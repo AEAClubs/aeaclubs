@@ -1,0 +1,38 @@
+<form>
+	<title>{PRIVATE.FORM_ACTION_TITLE} Vendor</title>
+	<action>index.php?sub=vendors&action=store</action>
+	<name>edit</name>
+	<width>540</width>
+
+	<formtag>true</formtag>
+	<border>true</border>
+	
+	<buttons>		
+		<set>
+			<footer>true</footer>
+			<header>true</header>
+		</set>
+
+		<return onclick="" button="return" >
+			<location>index.php?sub=vendors</location>
+		</return>
+
+		<save onclick="" button="saveall">
+			<location>javascript:document.forms[0].submit();</location>
+		</save>
+
+	</buttons>
+
+	<redirect>index.php?sub=vendors</redirect>
+
+	<fields>
+
+		<vendor_id type="hidden" hidden="true"/>
+
+		<vendor_name type="textbox" size="40:100" unique="true" required="true" validate="A:1:100">
+			<title>Vendor Name</title>
+			<description>Enter an unique name for this vendor.</description>
+		</vendor_name>
+
+	</fields>
+</form>

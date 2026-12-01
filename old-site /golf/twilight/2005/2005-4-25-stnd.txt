@@ -1,0 +1,19 @@
+Rpt#3B5                        2005 AEAGC Twilight                     05/04/05
+Page: 1                   TEAM RANKING - EVENTS 1 to 3
+                  Next Event To Be Played -- Event# 4 05/02/05
+================================================================================
+                       TEAM  PLAYER   SUB    DROP   ADJ   |  TOTAL  | LAST EVENT
+PS TEAM               POINTS POINTS  POINTS POINTS POINTS | POINTS  |  04/25/05
+===================== ====== ======= ====== ====== ====== | ======= | ==========
+01 TEAM 6                      95.00                      |   95.00 |    32.00
+02 TEAM 3                      76.00                      |   76.00 |    30.00
+03 TEAM 9                      70.00                      |   70.00 |    18.00
+04 TEAM 7   *                  60.00                      |   60.00 |
+05 TEAM 1                      58.00                      |   58.00 |    20.00
+06 TEAM 5   *                  57.00                      |   57.00 |    30.00
+06 TEAM 4                      57.00                      |   57.00 |    28.00
+08 TEAM 2   *                  54.00                      |   54.00 |    18.00
+09 TEAM 8                      49.00                      |   49.00 |    16.00
+
+*  - Team with 1 BYE
+** - Team with 2 BYES

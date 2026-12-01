@@ -1,0 +1,13 @@
+# Begin password protection #
+AuthName "Password Protected"
+Require valid-user
+AuthUserFile "/home/users/web/b1082/ipw.aeaclubs/public_html/invest/invclub/members/.htpasswd"
+AuthType basic
+# End password protection #
+
+
+
+AuthGroupFile /dev/null
+<Limit GET POST>
+</Limit>
+#AuthUserFile "/home/users/web/b1082/ipw.aeaclubs/.htpasswds/invest/invclub/members/passwd"

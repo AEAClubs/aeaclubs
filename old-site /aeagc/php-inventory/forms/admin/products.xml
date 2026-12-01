@@ -1,0 +1,28 @@
+<form>
+
+	<forms>
+		<add>products/add.xml</add>
+		<edit>products/add.xml</edit>
+		<details>products/details.xml</details>
+		<list>products/list.xml</list>
+	</forms>
+
+	<table>products</table>
+	<table_uid>product_id</table_uid>
+
+
+	<URIdata>
+		<action>action</action>
+
+		<add>add</add>
+		<details>details</details>
+		<delete>delete</delete>
+		<edit>edit</edit>
+		<list>list</list>
+		<search>search</search>
+
+		<store>store</store>
+	</URIdata>
+
+
+</form>

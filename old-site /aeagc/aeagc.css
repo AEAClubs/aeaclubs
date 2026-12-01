@@ -1,0 +1,403 @@
+<!--
+
+.main {margin-left:auto; margin-right:auto; top: 0px; width: 728px;}
+.content {margin-left:auto; margin-right:auto; width: 728px;}
+/*.cell_banner {position: relative; top: 0px; width: 100%; height: 130px;}
+.cell_navmenu {position: relative; top: 0px; width: 100%; height: 100px;}*/
+.cell_body {margin-left:auto; margin-right:auto; margin-top: 200px; width: 500px;}
+.cell_footer {position: relative; bottom: 0px; width: 100%;}
+
+.leftbar {
+	float: left;
+	width: 150px;
+}
+
+img {
+	border: 0px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sidebar{
+	position: fixed;
+	top: 100px;
+	left:5%;
+}
+.aeagctitle {
+	position: fixed;
+	top: 0;
+}
+
+
+/*Jeff's Stuff*/
+#available{
+	color:#009900;
+}
+
+#not_available{
+	color:#FF0000;
+}
+
+#over_due{
+	color:#FF0000;
+}
+
+#dhtmltooltip{
+	position: absolute;
+	width: 150px;
+	border: 1px solid black;
+	padding: 2px;
+	background-color: lightgray; /*lightyellow*/
+	visibility: hidden;
+	z-index: 100;
+	text-align:center;
+	/*Remove below line to remove shadow. Below line should always appear last within this CSS*/
+	filter: progid:DXImageTransform.Microsoft.Shadow(color=gray,direction=135);
+}
+
+th {
+	background-color:#2DB6E0;
+	color:#FFFFFF;
+	}
+	
+th.form{
+	background-color:#FFFFFF;
+	color:#000000;
+	font:bold;
+	}
+
+a.head {
+	color:#FFFFFF;
+	font:bold;
+	text-decoration: none;
+}
+/*Nav bar styles*/
+/*#864C4D and #8B2346 are official Aerospace colors*/
+
+ul.nav,
+.nav ul{
+	margin: 0;
+	padding: 0;
+	cursor: default;
+	list-style-type: none;
+	display: inline;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-weight: bolder;
+	text-align: center;
+}
+
+ul.nav{
+	display: table;
+	width: 100%;
+	table-layout: fixed;
+}
+
+ul.nav>li{
+	display: table-cell;
+	position: relative;
+	padding: 2px 6px;
+}
+
+ul.nav li>ul{
+	display: none;
+	position: relative;
+	margin-left: -6px;
+	margin-top: 2px;
+	margin-right: -6px;
+	margin-bottom: -2px;
+	text-align: left;
+	font-weight: normal;
+}
+
+ul.nav li:hover>ul{
+	display: block;
+}
+
+.nav ul li a{
+	display: block;
+	padding: 2px 10px;
+}
+
+/*Menu styles*/
+
+ul.nav,
+.nav ul,
+.nav ul li a{
+	background-color: #FFFFFF;
+	color: #8B2346;
+}
+
+ul.nav li:hover,
+.nav ul li a:hover{
+	background-color: #8B2346;
+	color: #FFFFFF;
+}
+
+ul.nav li:active,
+.nav ul li a:active{
+	background-color: #864C4D;
+	color: #FFFFFF;
+}
+
+.nav a{
+	text-decoration: none;
+}
+
+/*body styles*/
+
+h1 {
+	text-align:left;
+	font-size:18px;
+}
+h2 {
+	text-align:center;
+	font-size:18px;
+}
+
+h3, h4 {
+	position: relative; left: 25px;
+}
+
+p.body {
+	position: relative; left: 50px;
+	margin-right: 100px;
+	text-align:justify;
+	font-size: 14px;
+}
+p.list {
+	position: relative; left: 75px;
+	margin-right: 100px;
+	text-align:justify;
+	font-size: 14px;
+}
+
+a {
+	color: #2DB6E0;
+	text-decoration: none;
+}
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+}
+p.bodycenter {
+	position: relative; left: 50px;
+	margin-right: 100px;
+	text-align:center;
+	font-size: 14px;
+}
+
+p.footer {
+	font-size: 12px;
+	text-align: center;
+}
+
+#bottom_fade {
+	width: 100%;
+	height: 200px;
+	z-index: 99;
+	position: fixed;
+	bottom: 0px;
+	background: url("bottom-fade.png") bottom center repeat;
+}
+
+.clearit {
+	margin: 0;
+	padding: 0;
+	height: 0;
+	clear: both;
+}
+
+/* BUBBLE PLASTIC HORIZONTAL MENU */
+
+.bubplastic.horizontal {
+	width: 100%;
+	height: 27px;
+	margin: 0;
+	padding: 0;
+	background: #000000 url(images/bg-bubplastic.gif) top left repeat-x;
+}
+.bubplastic.horizontal ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.bubplastic.horizontal ul li {
+	float: left;
+	margin: 0;
+	padding: 0;
+	background: transparent url(images/bg-bubplastic-button.gif) top left no-repeat;
+}
+
+.bubplastic.horizontal ul li a {
+	display: block;
+	height: 27px;
+	padding-left: 5px;
+	float: left;
+	text-transform: uppercase;
+	font-family: "Helvetica Neue",helvetica,"microsoft sans serif",arial,sans-serif;
+	font-size: 70%;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+
+.bubplastic.horizontal ul li a span.menu_ar {
+	display: block;
+	float: left;
+	height: 22px;
+	padding-top: 5px;
+	padding-right: 5px;
+	background: transparent url(images/bg-bubplastic-button.gif) top right no-repeat;
+	cursor: pointer;
+}
+/* END BUBBLE PLASTIC HORIZONTAL MENU */
+
+
+
+/* BUBBLE PLASTIC VERTICAL MENU */
+
+.bubplastic.vertical {
+	width: 175px;
+	margin: 0px;
+	padding: 25px;
+	padding-top: 10px;
+	padding-left: 0px;
+	display: block;
+}
+.bubplastic.vertical ul {
+	display: block;
+	list-style: none;
+	margin: 0;
+	padding: 15px;
+}
+.bubplastic.vertical ul li {
+	display: block;
+	float: left;
+	width: 100%;
+	height: 50px;
+	margin: 0;
+	padding: 0px;
+	background: transparent url(images/bg-bubplastic-button.gif) top left no-repeat;
+}
+
+.bubplastic.vertical ul li a {
+	display: block;
+	margin: 0;
+	width: 100%;
+	height: 35px;
+	padding-left: 0px;
+	text-transform: uppercase;
+	font-family: "Impact";
+	font-size: 100%;
+	color: #ffffff;
+	text-decoration: none;
+	background: transparent url(images/bg-bubplastic-button.gif) top left no-repeat;
+	text-align: center;
+	font-size: 16px;
+}
+
+.bubplastic.vertical ul li a span.menu_ar {
+	display: block;
+	margin: 0;
+	width: 100%;
+	height: 35px;
+	padding-top: 15px;
+	padding-right: 0px;
+	padding: 	13px;
+	background: transparent url(images/bg-bubplastic-button.gif) top right no-repeat;
+	cursor: pointer;
+}
+/* END BUBBLE PLASTIC VERTICAL MENU */
+
+
+
+/* AQUA HOVER */
+.bubplastic.aqua ul li a:hover,
+.bubplastic.aqua ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-aqua.gif) top left no-repeat;
+}
+.bubplastic.aqua ul li a:hover span.menu_ar,
+.bubplastic.aqua ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-aqua.gif) top right no-repeat;
+}
+
+
+/* BLUE HOVER */
+.bubplastic.blue ul li a:hover,
+.bubplastic.blue ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-blue.gif) top left no-repeat;
+}
+.bubplastic.blue ul li a:hover span.menu_ar,
+.bubplastic.blue ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-blue.gif) top right no-repeat;
+}
+
+
+/* GRAY HOVER */
+.bubplastic.gray ul li a:hover,
+.bubplastic.gray ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-gray.gif) top left no-repeat;
+}
+.bubplastic.gray ul li a:hover span.menu_ar,
+.bubplastic.gray ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-gray.gif) top right no-repeat;
+}
+
+
+/* LIME HOVER */
+.bubplastic.lime ul li a:hover,
+.bubplastic.lime ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-lime.gif) top left no-repeat;
+}
+.bubplastic.lime ul li a:hover span.menu_ar,
+.bubplastic.lime ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-lime.gif) top right no-repeat;
+}
+
+
+/* ORANGE HOVER */
+.bubplastic.orange ul li a:hover,
+.bubplastic.orange ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-orange.gif) top left no-repeat;
+}
+.bubplastic.orange ul li a:hover span.menu_ar,
+.bubplastic.orange ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-orange.gif) top right no-repeat;
+}
+
+
+/* PINK HOVER */
+.bubplastic.pink ul li a:hover,
+.bubplastic.pink ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-pink.gif) top left no-repeat;
+}
+.bubplastic.pink ul li a:hover span.menu_ar,
+.bubplastic.pink ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-pink.gif) top right no-repeat;
+}
+
+
+/* PURPLE HOVER */
+.bubplastic.purple ul li a:hover,
+.bubplastic.purple ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-purple.gif) top left no-repeat;
+}
+.bubplastic.purple ul li a:hover span.menu_ar,
+.bubplastic.purple ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-purple.gif) top right no-repeat;
+}
+
+
+/* RED HOVER */
+.bubplastic.red ul li a:hover,
+.bubplastic.red ul li.highlight a {
+	background: transparent url(images/bg-bubplastic-h-red.gif) top left no-repeat;
+}
+.bubplastic.red ul li a:hover span.menu_ar,
+.bubplastic.red ul li.highlight a span.menu_ar {
+	background: transparent url(images/bg-bubplastic-h-red.gif) top right no-repeat;
+}
+
+
+
+-->

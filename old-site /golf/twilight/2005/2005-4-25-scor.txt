@@ -1,0 +1,65 @@
+Rpt#8                          2005 AEAGC Twilight                     05/04/05
+Page: 1          GROSS HOLES FOR EVENT 3 - 04/25/05  Flight ALL
+================================================================================
+1999 Twilight B/B      HOLE:  1  2  3  4  5  6  7  8  9
+                      B-PAR:  3  4  3  3  4  4  4  3  4   GROSS
+PS PLAYER             B-PAR:  3  4  3  3  4  4  4  3  4   SCORE  HDCP  POINTS
+== ========================= ==========================   =====  ====  ======
+   BERNARD, JAY               -  -  -  -  -  -  -  -  -            6
+   BITTEN, ROBERT             -  -  -  -  -  -  -  -  -            6
+   BOHMAN, ROLF               3  5  4  3  5  4  4  4  4     36     8    12.00
+   BREKKE, JOHN               -  -  -  -  -  -  -  -  -            4
+   CALLOWAY, RAY              4  4  5  3  4  5  4  3  5     37     5    12.00
+   CHEE, FRANK                -  -  -  -  -  -  -  -  -           13
+   CHEN, NORM                 4  6  5  4  5  9  5  2  6     46    12    12.00
+   COULTRIP, BRIAN            -  -  -  -  -  -  -  -  -            0
+   CROFTON, MARK              5  5  5  4  6  4  4  4  5     42     7    12.00
+   DE LA PUENTE, HECTOR       3  4  4  3  4  5  4  4  5     36     8    12.00
+   DRINKGERN, LYLE            -  -  -  -  -  -  -  -  -            5
+   DUCLOS, DON                -  -  -  -  -  -  -  -  -            9
+   FEJERAN, KIN               -  -  -  -  -  -  -  -  -            2
+   FLEISCHAUER, PAUL          -  -  -  -  -  -  -  -  -            3
+   FURUMOTO, GREG             -  -  -  -  -  -  -  -  -           15
+   GETZEWICH, BRIAN           3  8  6  4  3  5  6  4  5     44    12    12.00
+   GORNEY, DAVE               4  5  4  3  5  4  4  4  6     39     3    12.00
+   GRANT, STEVE               6  5  5  3  6  7  6  3  5     46     9     8.00
+   GRIESSER, WALT             -  -  -  -  -  -  -  -  -            4
+   GUTIERREZ, DAVE            4  5  3  4  5  5  6  3  5     40     5    16.00
+   HEIDNER, RICK              -  -  -  -  -  -  -  -  -            6
+   HELLIE, GENE               -  -  -  -  -  -  -  -  -            7
+   HERM, RON                  6  5  4  5  4  5  4  4  6     43     6     6.00
+   KELLOGG, BOB               -  -  -  -  -  -  -  -  -            8
+   KENDALL, RANDY             -  -  -  -  -  -  -  -  -            6
+   KIM, YONG                  -  -  -  -  -  -  -  -  -            1
+   KRIKORIAN, YOGI            -  -  -  -  -  -  -  -  -           13
+   LAVALLEE, BOB              -  -  -  -  -  -  -  -  -            4
+   LEPISTO, MARK              4  5  4  3  6  4  3  4  5     38     6    18.00
+   LOVE, DON                  4  6  5  4  3  3  4  4  6     39     4     6.00
+   MALTESE, ROBERT            -  -  -  -  -  -  -  -  -            8
+   MCANDREW, MIKE             -  -  -  -  -  -  -  -  -           14
+   MIN, INKI                  4  5  4  3  5  5  5  3  5     39     7    20.00
+   OTSUBO, YEN                -  -  -  -  -  -  -  -  -            7
+   PALUTZKE, RICK             3  7  4  5  3  4  5  5  5     41     4    12.00
+   PAOUR, FRANK               -  -  -  -  -  -  -  -  -            3
+   PERESZTEGY, SAM            -  -  -  -  -  -  -  -  -            5
+   PRAZAK, JAN                -  -  -  -  -  -  -  -  -            8
+   RITCHIE, GARRY             -  -  -  -  -  -  -  -  -            4
+   RODGERS, TIMM              -  -  -  -  -  -  -  -  -            7
+   RODRIGUEZ, RICHARD         -  -  -  -  -  -  -  -  -            4
+   SAKAGUCHI, ED              4  5  6  4  4  4  4  3  3     37     5    18.00
+   SCHANNEP, BOB              -  -  -  -  -  -  -  -  -            4
+   SCHUTTE, AARON             -  -  -  -  -  -  -  -  -            7
+   SHIBATA, AL                -  -  -  -  -  -  -  -  -            5
+   SIMMONS, FRED              -  -  -  -  -  -  -  -  -           15
+   SIVJEE, MAZAHER            -  -  -  -  -  -  -  -  -            2
+   SKRATT, JOHN               -  -  -  -  -  -  -  -  -            2
+   ST. JOHN, RALPH            -  -  -  -  -  -  -  -  -            6
+   STECKEL, GARY              -  -  -  -  -  -  -  -  -            5
+   STEWART, TOM               -  -  -  -  -  -  -  -  -            7
+   SUTTON, DAVE               -  -  -  -  -  -  -  -  -            5
+   TOMEI, JOE                 4  5  3  5  6  5  5  3  5     41     3     4.00
+   UNVERZAGT, ROB             -  -  -  -  -  -  -  -  -            3
+   WILLIAMS, RANDY            -  -  -  -  -  -  -  -  -            4
+   YAHNER, JACK               -  -  -  -  -  -  -  -  -            4
+   YOUNGE, FITZROY            -  -  -  -  -  -  -  -  -            0
+

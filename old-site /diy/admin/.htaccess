@@ -1,0 +1,9 @@
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+AuthName "Adiministrative Area" 
+AuthType Basic 
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/htpass/hic/hic.htpasswd
+AuthGroupFile /home/users/web/b1082/ipw.aeaclubs/htpass/hic/hic.htgroup
+require user hicadmin

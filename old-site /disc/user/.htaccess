@@ -1,0 +1,17 @@
+
+# Begin password protection #
+AuthName "Password Protected"
+AuthType Basic 
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/disc/disc.htpasswd
+require valid-user
+# End password protection #
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+
+
+
+AuthGroupFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/disc/disc.htgroup
+
+
