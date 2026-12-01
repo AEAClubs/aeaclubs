@@ -1,0 +1,1 @@
+document.write ('<tr><td valign=top class=fontbs>•</td><td class=fontbs><a href="/page1.html">Club Meetings</a></td></tr>');

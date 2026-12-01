@@ -1,0 +1,138 @@
+A:visited {
+	COLOR: #007dd3; TEXT-DECORATION: underline
+}
+A:link {
+	COLOR: #005fa0; TEXT-DECORATION: underline
+}
+.fontw {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: verdana
+}
+.fontb {
+	FONT-SIZE: 10pt; COLOR: #000000; FONT-FAMILY: verdana
+}
+.fontbs {
+	FONT-SIZE: 8pt; COLOR: #000000; FONT-FAMILY: verdana
+}
+.fontbs A:link {
+	FONT-SIZE: 8pt; COLOR: #000000; FONT-FAMILY: verdana; TEXT-DECORATION: none
+}
+.fontbs A:visited {
+	FONT-SIZE: 8pt; COLOR: #006eba; FONT-FAMILY: verdana; TEXT-DECORATION: none
+}
+.fontbs A:active {
+	FONT-SIZE: 8pt; COLOR: red; FONT-FAMILY: verdana
+}
+.fontbs A:hover {
+	FONT-SIZE: 8pt; COLOR: red; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontbsl {
+	FONT-SIZE: 8pt; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.fontbsl A:link {
+	FONT-SIZE: 8pt; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4; TEXT-DECORATION: none
+}
+.fontbsl A:visited {
+	FONT-SIZE: 8pt; COLOR: #006eba; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4; TEXT-DECORATION: none
+}
+.fontbsl A:active {
+	FONT-SIZE: 8pt; COLOR: red; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.fontbsl A:hover {
+	FONT-SIZE: 8pt; COLOR: red; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4; TEXT-DECORATION: underline
+}
+.fontb A:link {
+	FONT-SIZE: 10pt; COLOR: #005fa0; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontb A:visited {
+	FONT-SIZE: 10pt; COLOR: #007dd3; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontb A:active {
+	FONT-SIZE: 10pt; COLOR: #005fa0; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontb A:hover {
+	FONT-SIZE: 10pt; COLOR: #ff0000; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontw A:link {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontw A:visited {
+	FONT-SIZE: 11px; COLOR: #efefef; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontw A:active {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+BODY {
+	MARGIN-LEFT: 0pt
+}
+BODY {
+	MARGIN-RIGHT: 0pt
+}
+BODY {
+	MARGIN-TOP: 0pt
+}
+BODY {
+	MARGIN-BOTTOM: 0pt
+}
+.celld {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: verdana; BACKGROUND-COLOR: #006eba
+}
+.celld A:link {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: verdana; BACKGROUND-COLOR: #005fa0; TEXT-DECORATION: underline
+}
+.celld A:visited {
+	FONT-SIZE: 11px; COLOR: #eff3ff; FONT-FAMILY: verdana; BACKGROUND-COLOR: #007dd3; TEXT-DECORATION: underline
+}
+.celld A:hover {
+	FONT-SIZE: 11px; COLOR: #ff0000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #006eba; TEXT-DECORATION: underline
+}
+.celll A:link {
+	FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.celll A:visited {
+	FONT-SIZE: 11px; COLOR: #007dd3; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.celll A:hover {
+	FONT-SIZE: 11px; COLOR: #ff0000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.celll {
+	FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #d6e4f4
+}
+.cellw A:link {
+	FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #ffffff
+}
+.cellw A:visited {
+	FONT-SIZE: 11px; COLOR: #007dd3; FONT-FAMILY: verdana; BACKGROUND-COLOR: #ffffff
+}
+.cellw A:hover {
+	FONT-SIZE: 11px; COLOR: #ff0000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #ffffff
+}
+.cellw {
+	FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: verdana; BACKGROUND-COLOR: #ffffff
+}
+.button {
+	FONT-WEIGHT: bold; FONT-SIZE: 8pt; COLOR: #ffffff; FONT-FAMILY: Verdana; BACKGROUND-COLOR: #005fa0
+}
+.form {
+	FONT-SIZE: 8pt; COLOR: #000000; FONT-FAMILY: Verdana; BACKGROUND-COLOR: #ffffff
+}
+.bgcolor {
+	BACKGROUND-COLOR: #006eba
+}
+.ltbgcolor {
+	BACKGROUND-COLOR: #d6e4f4
+}
+.color {
+	COLOR: #006eba
+}
+.fontbh A:link {
+	FONT-SIZE: 10pt; COLOR: #005fa0; LINE-HEIGHT: 18px; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontbh A:visited {
+	FONT-SIZE: 10pt; COLOR: #007dd3; LINE-HEIGHT: 18px; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontbh A:active {
+	FONT-SIZE: 10pt; COLOR: #005fa0; LINE-HEIGHT: 18px; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}
+.fontbh A:hover {
+	FONT-SIZE: 10pt; COLOR: #ff0000; LINE-HEIGHT: 18px; FONT-FAMILY: verdana; TEXT-DECORATION: underline
+}

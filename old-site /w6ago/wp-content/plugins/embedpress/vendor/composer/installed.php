@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'embedpress/embedpress',
+        'pretty_version' => 'dev-main',
+        'version' => 'dev-main',
+        'reference' => '121122964a85a78ccf7f5644f83a6a6cafd949fc',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => false,
+    ),
+    'versions' => array(
+        'embedpress/embedpress' => array(
+            'pretty_version' => 'dev-main',
+            'version' => 'dev-main',
+            'reference' => '121122964a85a78ccf7f5644f83a6a6cafd949fc',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'priyomukul/wp-notice' => array(
+            'pretty_version' => 'v2.x-dev',
+            'version' => '2.9999999.9999999.9999999-dev',
+            'reference' => '5471f3262e583ebcba56062d84faecc910bd04d6',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../priyomukul/wp-notice',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'wpdevelopers/embera' => array(
+            'pretty_version' => 'dev-latest',
+            'version' => 'dev-latest',
+            'reference' => 'c7fbe172e54efd012a17e74683dac8adb90a8c0d',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../wpdevelopers/embera',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
