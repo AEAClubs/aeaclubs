@@ -1,0 +1,5 @@
+
+AuthType Basic
+AuthName "Restricted Area"
+AuthUserFile "/home/users/web/b1082/ipw.aeaclubs/.htpasswds/taichi/private/passwd"
+require valid-user

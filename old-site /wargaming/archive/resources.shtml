@@ -1,0 +1,122 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<title>AEA Wargamers Club Resources</title>
+   <meta name="keywords" content="AEA Wargamers Club Resources">
+   <meta name="description" content="Gaming resources including role-playing documents, web sites, and more.">
+
+
+<script language="JavaScript">
+
+<!-- hide from old browsers
+
+// DATA VALIDATION
+function runSubmit (myForm, button) {
+	  alert("Your suggestion has been sent. Thank you.");
+     myForm.submit();
+}
+
+// -->
+
+</script>
+</head>
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<center>
+<table  width="600"><tr><td><center>
+<a href="index.shtml"><img src="banner.jpg" alt="AEA Wargamers" width="600" height="60" border="0"></a></center>
+<br><br>
+
+<!-- TITLE -->
+<center><font size="+2" face="Arial,Helvetica,Verdana"><b><i>Resources</i></b></font>
+</center>
+<br><br>
+
+<center>
+<table width="100%" cellpadding=3 cellspacing=1 bgcolor="#FFFFFF" border=0>
+<tr bgcolor="#660000"><th colspan=2><font size="+1" color="#FFCC00" face="arial,helvetica,verdana">Documents</font></th></tr>
+<tr bgcolor="#FF9966"><th>Description</th><th>Format</th></tr>
+<tr><td bgcolor="#FFDDDD"><img src="../images/pdf.gif" alt="PDF" width=15 height=16> <a href="documents/dnd2nd.pdf">AD&amp;D 2nd Edition Character Sheet</a></td><td bgcolor="#FFDDDD" align=center><font size=-1 face="arial,helvetica,verdana">PDF</font></td></tr>
+<tr><td bgcolor="#FFDDDD"><img src="../images/pdf.gif" alt="PDF" width=15 height=16> <a href="documents/dnd3rd.pdf">AD&amp;D 3rd Edition Character Sheet - Ema's v2.66</a></td><td bgcolor="#FFDDDD" align=center><font size=-1 face="arial,helvetica,verdana">PDF</font></td></tr>
+<tr><td bgcolor="#FFDDDD"><img src="../images/excel.gif" alt="excel" width=16 height=16> <a href="documents/dnd3rd.xls">AD&amp;D 3rd Edition Character Sheet</a></td><td bgcolor="#FFDDDD" align=center><font size=-1 face="arial,helvetica,verdana">Excel</font></td></tr>
+</table>
+</center>
+
+<br><br>
+
+<center><table width="100%" cellpadding=3 cellspacing=1 bgcolor="#FFFFFF" border=0>
+<tr bgcolor="#660000"><th colspan=3><font size="+1" color="#FFCC00" face="arial,helvetica,verdana">Web Sites</font></th></tr>
+<tr bgcolor="#FF9966">
+<th>Site</th>
+<th>What can it do for me?</th>
+</tr>
+<tr>
+<td bgcolor="#FFDDDD"><a href="http://home1.gte.net/res0k39k/">Ron Hopkins' Cthulhu Campaign</a>
+<br><font size=-1>http://home1.gte.net/res0k39k/</font></td>
+<td bgcolor="#FFDDDD"><font size=-1 face="arial,helvetica,verdana">The site that supports Ron's Cthulhu campaign.  Contains story, evidence, people.</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFDDDD"><a href="http://www.Gamecabinet.com/">The Game Cabinet</a>
+<br><font size=-1>http://www.Gamecabinet.com/</font></td>
+<td bgcolor="#FFDDDD"><font size=-1 face="arial,helvetica,verdana">Good list of game shops and links, reviews, articles.</font></td>
+</tr>
+<tr>
+<td bgcolor="#FFDDDD"><a href="http://pcgen.sourceforge.net/">PC Gen</a>
+<br><font size=-1>http://pcgen.sourceforge.net//</font></td>
+<td bgcolor="#FFDDDD"><font size=-1 face="arial,helvetica,verdana">Character generator and maintenance program.</font></td>
+</tr>
+</table>
+</center>
+
+
+<br><br>
+
+<center><table width="100%" cellpadding=3 cellspacing=1 bgcolor="#FFFFFF" border=0>
+<tr bgcolor="#660000"><th colspan=3><font size="+1" color="#FFCC00" face="arial,helvetica,verdana">Miscellaneous</font></th></tr>
+<tr>
+<td bgcolor="#FFDDDD"><a href="documents/overlord.shtml">The Top 100 Things I'd Do If I Ever Became An Evil Overlord </a>
+</td>
+</tr>
+<tr>
+<td bgcolor="#FFDDDD"><a href="http://www.socalgamesday.com/">Southern California Games Day</a>
+</td>
+</tr>
+</table>
+</center>
+
+
+<!-- Feedback -->
+<br><br><center>
+<form action="http://www.aeaclubs.org/cgibin/mailform.cgi" method="POST">
+<input type="hidden" name="mailformToEmail"   value="wargaming@aeaclubs.org">
+<input type="hidden" name="mailformToName"    value="Wargaming Webmaster">
+<input type="hidden" name="mailformFromEmail" value="">
+<input type="hidden" name="mailformFromName"  value="Wargaming Visitor">
+<input type="hidden" name="mailformSubject"   value="Wargaming Link Suggestion">
+<table>
+<tr><td><font color="#660000"><b>Suggest a site:</b></font></td>
+<td><input type=text name="Link" size=40 maxlength=255>
+<input type="submit" value="Send" onclick="runSubmit(this.form)">
+</td></tr>
+</table>
+</center>
+
+<br>
+
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+</center>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+<br>
+
+</body>
+</html>

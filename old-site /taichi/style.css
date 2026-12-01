@@ -1,0 +1,53 @@
+body {
+	font-family: Arial, helvetica,sans-serif; 
+}
+
+td
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 10pt;
+}
+
+p
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 10pt;
+}
+
+h1
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 28pt;
+	color: #669999;
+	font-weight: bold;
+}
+
+h2
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 18pt;
+	color: #669999;
+	font-weight: bold;
+}
+
+h3
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 14pt;
+	color: #669999;
+	font-weight: bold;
+}
+
+.title
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 11pt;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+
+.smalltext
+{
+	font-family: Arial, helvetica,sans-serif;
+	font-size: 9pt;
+}
