@@ -1,0 +1,83 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <link rel="stylesheet" href="aeagc.css" type="text/css" />
+ <title>AEA-GCE</title>
+ <meta name="keywords" content="AEA Gaming Club East">
+ <meta name="description" content="To provide an East coast based forum for participating in and exchanging information and experiences on a wide variety of gaming opportunities, including card games, board games, role playing games, computer games, and other social gaming events.">
+</head>
+<body>
+<!-- BANNER -->
+<table style="width: 728px;" border="0" cellpadding="5">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td><a href="index.shtml"><img src="aeagce-banner.png" border="0" alt="AEAGC-Banner" width="728" height="90" /></a></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><br />
+<div class="menu bubplastic vertical blue">
+<ul>
+<li class="highlight"><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+<li><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+<li><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+<li><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+</ul>
+<br class="clearit" /></div>
+</td>
+<td style="text-align: center;">
+<table style="width: 744px;" border="0" cellspacing="8" cellpadding="8">
+<tbody>
+<tr valign="top">
+<td style="text-align: center;">
+<h2 style="font-family: Impact;color: #80aadc;">Purpose:</h2>
+<p style="text-align: center;"><span style="font-family: comic sans ms,sans-serif;font-size:medium;">To provide an East coast based social forum for participating in and exchanging information and experiences on a wide variety of gaming opportunities, including card games, board games, role playing games, computer games, and other&nbsp;gaming events.</span></p>
+<span style="font-family: Comic Sans MS;"><br /></span>
+<h2 style="font-family: Impact;color: #80aadc;">Benefits:</h2>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">Members can borrow from our impressive <a href="inventory.shtml">inventory</a> of games and supplements</span></p>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">Members may can suggest new game acquisitions&nbsp;for the club inventory</span></p>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">Members may vote&nbsp;on&nbsp;all suggested game acquisitions&nbsp;for the club inventory</span></p>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">Free Food at Club sponsored gaming events</span></p>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">$15 game convention reimbursement (once/year)</span></p>
+<p style="text-align: justify; padding-left: 90px;"><span style="font-family: Comic Sans MS;">Free figurine for roleplaying (once/year; you purchase, we reimburse, up to $10)</span></p>
+<p style="text-align: justify;">&nbsp;</p>
+<table style="text-align: center; width: 100%;" border="3" cellspacing="0" cellpadding="5" bgcolor="#4d6e9f" bordercolor="#000000">
+<tbody>
+<tr style="background-color: #6ca1d9;" valign="top">
+<td style="background-color: #80aadc;" colspan="2" align="center" valign="top"><span style="font-family: Impact; color: #ffffff; font-weight:normal;">Activities</span></td>
+</tr>
+<tr bgcolor="#ffffff">
+<td align="center" bgcolor="#8c8d8e"><span style="font-family: Comic Sans MS; color: #ffffff;">Board Games</span></td>
+<td align="center"><span style="font-family: Comic Sans MS;"><span style="color: #80aadc;">Lunch time, evening, and weekend board game sessions are held occasionally or by request. Railroad board games are generally held on Prez Day, Memorial Day, and Labor Day.</span></span></td>
+</tr>
+<!--                       
+<tr bgcolor="#ffffff">
+<td align="center" bgcolor="#8c8d8e"><span style="font-family: Comic Sans MS; color: #ffffff;" mce_style="font-family: Comic Sans MS; color: #ffffff;">Computer Games</span></td>
+<td align="center"><span style="font-family: Comic Sans MS; color: #4d6e9f;" mce_style="font-family: Comic Sans MS; color: #4d6e9f;">A couple of computer games are available for checkout, including Neverwinter Nights.</span></td>
+</tr>
+-->
+<tr bgcolor="#ffffff">
+<td width="24%" align="center" bgcolor="#8c8d8e"><span style="font-family: Comic Sans MS; color: #ffffff;">Roleplaying Games</span></td>
+<td width="76%" align="center"><span style="font-family: Comic Sans MS; color: #4d6e9f;"><span style="color: #80aadc;">Interested in getting a tabletop RPG together? </span><a href="mailto:scsexton@gmail.com"><span style="color: #80aadc;">Let us know!</span></a> </span></td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+<div style="width: 620px; margin-left: auto; margin-right: auto;"><!-- FOOTER --><!--#INCLUDE FILE="footer.html" -->
+<div style="margin: auto; width: 50%;">
+<div style="text-align:center;font-style:italic;font-variant:small-caps;float:left;">This page was last updated:&nbsp;&nbsp;</div>
+<div style="text-align:center;font-weight:bold;text-transform:uppercase;text-decoration:blink;float:left;"><!--#config timefmt="%b %d, %Y"--><!--#echo var="LAST_MODIFIED" --></div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

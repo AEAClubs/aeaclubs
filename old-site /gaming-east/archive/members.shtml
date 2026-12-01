@@ -1,0 +1,73 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<title>AEA Wargamers Club Members</title>
+   <meta name="keywords" content="AEA Wargamers Club Members">
+   <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+<body bgcolor="#FFFFFF">
+
+
+
+<!-- BANNER -->
+<table  width="600" align="center"><tr><td align="center">
+<a href="index.shtml"><img src="banner.jpg" alt="AEA Wargamers" width="600" height="60" border="0"></a>
+<br><br>
+
+<table width="95%" border=0 align="center">
+<tr><td>
+<center><font size="+2" face="Arial,Helvetica,Verdana"><b><i>Membership</i></b></font>
+</center>
+</td><td align="right" valign="middle">
+<br><form action="http://www.aeaclubs.org/cgi-bin/warmail.cgi?admin" method="post">
+<input type="submit" value="Email Membership">
+</form>
+</td></tr></table>
+
+
+<table cellpadding=3 cellspacing=1 bgcolor="#FFFFFF" border=0 align="center">
+<tr bgcolor="#FF9966"><th>Name</th><th>Category</th><th>Dues</th><th>Status (FY09)</th></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Bearden, David</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Carey, Ron</td><td bgcolor="#FFDDDD" align=center>A3</td><td bgcolor="#FFDDDD" align=center>$12</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Catone, Adrienne</td><td bgcolor="#FFDDDD" align=center>A3</td><td bgcolor="#FFDDDD" align=center>$12</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Delevitt, Linda</td><td bgcolor="#FFDDDD" align=center>A3</td><td bgcolor="#FFDDDD" align=center>$12</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Delong, Les</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Desain, John</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Hopkins, Ron</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Kern, J.C.</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Marshall, Matthew</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Mueller, Mark</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Sexton, Steve</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Tucker, Tenna</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">White, Julie</td><td bgcolor="#FFDDDD" align=center>M1</td><td bgcolor="#FFDDDD" align=center>$10</td><td bgcolor="#FFDDDD" align="center">Paid</td></tr>
+<tr><td bgcolor="#FFDDDD" align="left">Wallace, Robin</td><td bgcolor="#FFDDDD" align=center>A3</td><td bgcolor="#FFDDDD" align=center>$12</td><td bgcolor="#FFDDDD" align="center">&nbsp;</td></tr>
+</table>
+
+
+<p align="left">
+<font size="-1">
+<br>* <b>Categories:</b> M1 (Aerospace employee), M2 (retired Aerospace employee), A1 (family of Aerospace), A2 (SMC employee), A3 (other)
+<br>* <b>Dues:</b> collected on or around January 15 of each year.
+<br>* Membership is based on the club's October 1 - September 30 calendar year.
+<br>* Members who join mid-year will pay full membership.
+</font>
+<br><br>
+<b>Want to Join?</b>  Submit an <img src="pdf.gif" alt="PDF" width=18 height=17> <a href="application.pdf">application form</a> [PDF format]
+</p>
+
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+<br>
+
+</body>
+</html>
+

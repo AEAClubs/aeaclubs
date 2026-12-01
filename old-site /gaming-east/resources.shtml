@@ -1,0 +1,87 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <title>AEA-GCE:  CLUB RESOURCES</title>
+ <meta name="keywords" content="AEA Gaming Club">
+ <meta name="description" content="AEA Gaming Club East">
+</head>
+<body bgcolor="#FFFFFF">
+<!-- BANNER -->
+<table style="width: 728px;" border="0" cellpadding="5">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td><a href="index.shtml"><img src="aeagce-banner.png" border="0" alt="AEAGC-Banner" width="728" height="90" /></a></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><br />
+<div class="menu bubplastic vertical blue">
+<ul>
+<li><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+<li class="highlight"><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+<li><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+<li><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+</ul>
+<br class="clearit" /></div>
+</td>
+<td>
+<table style="width: 744px;" border="0" cellspacing="20" cellpadding="20">
+<tbody>
+<tr valign="top">
+<td align="center">
+<h2 style="font-family: Impact;color: #80aadc;font-weight:normal;">Member Resources</h2>
+<br /><br />
+<table style="color: #000; text-decoration:none; font-family: " border="0">
+<tbody>
+<tr>
+<th>Site<br /><br /></th><th>Brief Description<br /><br /></th>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://boardgamegeek.com/">Board Game Geek</a></td>
+<td style="font-size:12px"><em>Great site for game information, reviews, player ratings, rules, and pictures. Highly recommended.</em></td>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://www.coolstuffinc.com/">Cool Stuff Inc.</a></td>
+<td style="font-size:12px"><em>Online Board/Card/Misc gaming reatiler with a wide selection, and great prices.</em></td>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://www.thinkgeek.com/">Think Geek</a></td>
+<td style="font-size:12px"><em>Hard to describe, but at least 6 or 7 different types of "AWESOME." <strong>Check it out!</strong></em></td>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://aeaclubs.org/gaming">AEA Gaming Club (West)</a></td>
+<td style="font-size:12px"><em>Our West coast equivalent. Good people, good times.</em></td>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://aeaclubs.org">Aerospace Employee Association</a></td>
+<td style="font-size:12px"><em>Our parent organization. <strong>"Thank you A.E.A.!"</strong></em></td>
+</tr>
+<tr>
+<td style="color: #80aadc; text-align:left; font-variant:small-caps;"><a style="text-decoration:none; font-weight:bold;" href="http://www.aero.org">The Aerospace Corporation</a></td>
+<td style="font-size:12px"><em>The Aerospace Corporation's public facing website.</em></td>
+</tr>
+</tbody>
+</table>
+<br /><br />
+<p align="center"><a title="AEA-GCE: Resources - Link Suggestion Form" href="https://docs.google.com/spreadsheet/embeddedform?formkey=dDl6Z0V6X0o0eWppaFItT211QTgtS1E6MQ" target="_blank">Suggest an addition to this page!</a></p>
+<br /><br />
+<div style="width: 620px; margin-left: auto; margin-right: auto;"><!--FOOTER --><!--#INCLUDE FILE="footer.html" -->
+<div style="margin: auto; width: 50%;">
+<div style="text-align:center;font-style:italic;font-variant:small-caps;float:left;">This page was last updated:&nbsp;&nbsp;</div>
+<div style="text-align:center;font-weight:bold;text-transform:uppercase;text-decoration:blink;float:left;"><!--#config timefmt="%b %d, %Y"--><!--#echo var="LAST_MODIFIED" --></div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

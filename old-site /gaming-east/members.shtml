@@ -1,0 +1,158 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <title>AEA-GCE:  MEMBERS</title>
+ <meta name="keywords" content="AEA Gaming Club">
+ <meta name="description" content="AEA Gaming Club East">
+</head>
+
+<body bgcolor="#FFFFFF">
+<p>&nbsp;</p>
+<!-- BANNER -->
+<table style="width: 728px;" border="0" cellpadding="5">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td><a href="index.shtml"><img src="aeagce-banner.png" alt="AEA-GCE-Banner" width="728" height="90" border="0" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><br />
+<div class="menu bubplastic vertical blue">
+<ul>
+<li><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+<li><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+<li class="highlight"><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+<li><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+</ul>
+</div>
+</td>
+<td style="text-align: center;">
+<table style="width: 744px;" border="0" cellspacing="8" cellpadding="8">
+<tbody>
+<tr valign="top">
+<td style="text-align: center;">
+<h2 style="font-family: Impact; color: #80aadc; font-weight: normal;">Members</h2>
+</td>
+<!--
+<td align="right" valign="middle"><br /> <form action="http://www.aeaclubs.org/cgi-bin/warmail.cgi?admin" enctype="application/x-www-form-urlencoded" method="post"><input type="submit" value="Email Membership" /> </form></td>
+--></tr>
+</tbody>
+</table>
+<br />
+<table border="0" cellspacing="1" cellpadding="3" align="center" bgcolor="#ffffff">
+<tbody>
+<tr style="background-color: #6ca1d9;" valign="top"><th><span style="color: #ffffff;">Name</span></th><th><span style="color: #ffffff;">Category</span></th><th width="15%"><span style="color: #ffffff;">Dues</span></th><!-- <th><span style="color: #ffffff;" mce_style="color: #ffffff;">(FY11)</span></th> --><th><span style="color: #ffffff;">(FY15)</span></th></tr>
+<tr>
+<td align="left" bgcolor="#cccccc">John Brader</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Abbey Bingaman</td>
+<td align="center" bgcolor="#cccccc">A</td>
+<td align="center" bgcolor="#cccccc">$12</td>
+<td align="center" bgcolor="#cccccc">&nbsp;Paid&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Adam Bingaman</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Greg Bloy</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Dorian Bloy</td>
+<td align="center" bgcolor="#cccccc">A</td>
+<td align="center" bgcolor="#cccccc">$12</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Edith Earley</td>
+<td align="center" bgcolor="#cccccc">A</td>
+<td align="center" bgcolor="#cccccc">$12</td>
+<td align="center" bgcolor="#cccccc">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Allison Moeller</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Todd Moeller</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Lori Redman</td>
+<td align="center" bgcolor="#cccccc">A</td>
+<td align="center" bgcolor="#cccccc">$12</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Stephen Redman</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Chia Richardson</td>
+<td align="center" bgcolor="#cccccc">A</td>
+<td align="center" bgcolor="#cccccc">$12</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Gregory Richardson</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Amy Roth</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">Scott Turner</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">George Valencia</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#cccccc">David Willmes</td>
+<td align="center" bgcolor="#cccccc">M</td>
+<td align="center" bgcolor="#cccccc">$10</td>
+<td align="center" bgcolor="#cccccc">&nbsp;</td>
+</tr>
+</tbody>
+</table>
+<p align="left"><br />* <strong>Categories:</strong> M (Aerospace employee, retired Aerospace employee), A (family of Aerospace, NRO/GOV employee, Friends and Family) <br />* <strong>Dues:</strong> collected on or around October 1 of each year. <br />* Membership is based on the club's October 1 - September 30 calendar year. <br />* Members who join mid-year will pay full membership. <br /><br /><strong>Want to Join?</strong> Submit an <a href="application.php">application form</a>.</p>
+&nbsp;&nbsp;
+<div style="width: 620px; margin-left: auto; margin-right: auto;"><!--  FOOTER  --><!--#INCLUDE FILE="footer.html" --></div>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+</body>
+</html>
