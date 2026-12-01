@@ -1,0 +1,270 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <title>AEA Gaming Club Members</title>
+ <meta name="keywords" content="AEA Gaming Club">
+ <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+
+<body bgcolor="#FFFFFF">
+<p>&nbsp;</p>
+<!-- BANNER -->
+<table width="728px" cellpadding="5">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td><a href="index.shtml"><img src="aeagc-banner.png" alt="AEAGC-Banner" width="728" height="90" border="0" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><br />
+<div class="menu bubplastic vertical red">
+<ul>
+<li><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+<li><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+<li class="highlight"><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+<li><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+</ul>
+</div>
+</td>
+<td>
+<table border="0" width="744" cellspacing="8" cellpadding="8">
+<tbody>
+<tr valign="top">
+<td align="center"><center><span style="font-family: Arial,Helvetica,Verdana; font-size: small;"><strong><em>Membership</em></strong></span></center></td>
+<td align="right" valign="middle"><br /><form action="http://www.aeaclubs.org/cgi-bin/warmail.cgi?admin" method="post"><input type="submit" value="Email Membership" /></form></td>
+</tr>
+</tbody>
+</table>
+<table border="0" cellspacing="1" cellpadding="3" align="center" bgcolor="#FFFFFF">
+<tbody>
+<tr bgcolor="#8b2346"><th><span style="color: #ffffff;">Name</span></th><th><span style="color: #ffffff;">Category</span></th><th width="15%"><span style="color: #ffffff;">Dues</span></th><th><span style="color: #ffffff;">Status (FY15)</span></th></tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Brethorst, Andrew</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Bucholhtz, Beth</td>
+<td align="center" bgcolor="#CCCCCC">A3</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Carey, Ron</td>
+<td align="center" bgcolor="#CCCCCC">A3</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Chaney, John</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Choi, Anthony</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Cohen, Nick</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Cox, Bill</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Delevitt, Linda</td>
+<td align="center" bgcolor="#CCCCCC">A3</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Desain, John</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Dillingham, Erik</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Everist, Jacob</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Fowler, Jesse</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Hopkins, Ron</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Howard, Beth</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Howard, Bryan</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Hsu-Schouten, Andrea</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Iwata, Curtis</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Kern, J.C.</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Lampen, Caleb</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Lampen, Sara</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Mahler, Anna Britt</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Mollner, Andrew</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Mueller, Mark</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Mulert, Greg</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Nemanick, Joseph</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Renkes, Scott</td>
+<td align="center" bgcolor="#CCCCCC">A2</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Risi, Matthew</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Schilling, John</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Schroeder, Tim</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Schouten, Shane</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Siegel, Joshua</td>
+<td align="center" bgcolor="#CCCCCC">A3</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">&nbsp;</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Sunshine, Nathan</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$12</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Thai, Daniel</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Utter, Alex</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">White, Julie</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+<tr>
+<td align="left" bgcolor="#CCCCCC">Yue, Yao</td>
+<td align="center" bgcolor="#CCCCCC">M1</td>
+<td align="center" bgcolor="#CCCCCC">$10</td>
+<td align="center" bgcolor="#CCCCCC">Paid</td>
+</tr>
+</tbody>
+</table>
+<p align="left"><br />* <strong>Categories:</strong> M1 (Aerospace employee), M2 (retired Aerospace employee), A1 (family of Aerospace), A2 (SMC employee), A3 (other) <br />* <strong>Dues:</strong> collected after October 1 of each year. Membership is based on the club's October 1 - September 30 calendar year. Membership fees are pro-rated based on month when member joins.  <br /><br /> <strong>Want to Join?</strong> Submit an <a href="AEAGC-Application.pdf">application form</a>.</p>
+<!-- FOOTER --> <!--#INCLUDE FILE="footer.html" --></td>
+</tr>
+</tbody>
+</table>
+<center><strong>Last Modified:</strong> <!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"--></center>
+</body>
+</html>

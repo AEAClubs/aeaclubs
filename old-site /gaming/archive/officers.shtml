@@ -1,0 +1,118 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <TITLE>AEA Gaming Club Officers</TITLE>
+ <meta name="keywords" content="AEA Gaming Club">
+ <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<p align="center">
+<table cellpadding=5  width="728px">
+  <tr>
+    <td>&nbsp;</td>
+    <td><a href="index.shtml"><img src="aeagc-banner.png" alt="AEAGC-Banner" width="728" height="90" border="0"></a></td>
+  </tr>
+  <tr>
+  <td width="25%" align="center" valign="top">
+  <br>
+  <div class="menu bubplastic vertical red">
+	<ul>
+		<li><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+		<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+		<li><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+		<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+		<li><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+		<li class="highlight"><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+	</ul>
+	<br class="clearit" />
+
+</div>
+</td>
+  <td>
+
+<table width="744" cellspacing="8" border="0" cellpadding="8">
+<tr valign=top>
+
+
+<td align="center">
+<center><font size="+2" face="Arial,Helvetica,Verdana"><b><i>Officers</i></b></font>
+</center>
+<br><br>
+
+
+<center>
+<table border=0 cellspacing=8>
+<tr>
+<td>
+<img src="images/desain-09.jpg" width="200" height="200" alt="John Desain" border=1 hspace=10>
+</td>
+<td>
+<img src="images/Nemanick.jpg" width="200" height="200" alt="Joe Nemanick" border=1 hspace=10>
+</td>
+</tr>
+<tr valign=top>
+<td align=center><b>President</b><br><a href="mailto:John.Desain@aero.org">John Desain</a><br>M2-341<br><br></td>
+<td align=center><b>Vice President</b><br><a href="mailto:EJoseph.Nemanick@aero.org">Joe Nemanick</a><br>M2-275</td>
+</tr>
+<tr>
+<td>
+<img src="images/Schouten.jpg" width="200" height="200" alt="Andrea Hsu Schouten" border=1 hspace=10>
+</td>
+<td>
+<img src="images/kern-09.jpg" width="200" height="200" alt="J.C. Kern" border=1 hspace=10>
+</td>
+</tr>
+<tr valign=top>
+<td align=center><b>Secretary</b><br><a href="mailto:Andrea.G.Hsu@aero.org">Andrea Hsu Schouten</a><br>M2-341<br><br></td>
+<td align=center><b>Treasurer</b><br><a href="mailto:Jeffrey.C.Kern@aero.org">J.C. Kern</a><br>M1-036</td>
+</tr>
+</table>
+</center>
+<br><br>
+
+
+<p>Elections are held at the beginning of each fiscal year in October.</p>
+
+<!-- Presidents -->
+<!-- TITLE -->
+<br><br>
+<center>
+<font size="5" face="Arial,Helvetica"><b>Former Presidents</b></font>
+<br><br>
+<table border="0" cellpadding="5" cellpadding=0 cellspacing=0 width="90%">
+<tr bgcolor="#BBBBBB">
+<td width="50"><b><font color="#880000">Year</font></b></td>
+<td><b><font color="#880000">President</font></b></td>
+<td width="50"><b><font color="#880000">Year</font></b></td>
+<td><b><font color="#880000">President</font></b></td>
+</tr>
+<tr>
+<td><font size=-1 face="arial,helvetica">2005-Present</font></td>
+<td><font size=-1 face="arial,helvetica">John Desain</font></td>
+<td><font size=-1 face="arial,helvetica">2000-2004</font></td>
+<td><font size=-1 face="arial,helvetica">Tenna Tucker</font></td>
+</tr><tr>
+<td><font size=-1 face="arial,helvetica">1995-2000</font></td>
+<td><font size=-1 face="arial,helvetica">David Bearden</font></td>
+<td><font size=-1 face="arial,helvetica">&nbsp;</font></td>
+<td><font size=-1 face="arial,helvetica">&nbsp;</font></td>
+</tr>
+</table>
+</center>
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+</body>
+</html>
