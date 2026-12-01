@@ -1,0 +1,10 @@
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+AuthName "Wii Club Member Access" 
+AuthType Basic 
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/wii/wii.htpasswd
+AuthGroupFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/wii/wii.htgroup
+require valid-user
+

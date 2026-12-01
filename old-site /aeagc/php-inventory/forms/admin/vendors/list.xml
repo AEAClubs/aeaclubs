@@ -1,0 +1,35 @@
+<form>
+	
+	<title>Vendors List</title>
+	<width>540</width>
+	<border>true</border>
+	
+	<fields>
+		<_count header="No" width="30" align="center" suffix="."/>
+		<vendor_name header="Title" align="left" />
+	</fields>
+
+	<header>
+		<titles>true</titles>
+		<buttons>
+			<delete onclick="" button="addnew" >
+				<location>index.php?sub=vendors&action=add</location>
+			</delete>
+		</buttons>
+	</header>
+
+	<buttons>
+
+		<delete onclick="" button="delete" >
+			<location>javascript:if(confirm('Are you sure you want to delete this record ?')) window.location='index.php?sub=vendors&action=delete&vendor_id={VENDOR_ID}&returnURL={CURRENT_PAGE}'</location>
+		</delete>
+
+		<details onclick="" button="edit" >
+			<location>index.php?sub=vendors&action=edit&vendor_id={VENDOR_ID}</location>
+		</details>
+
+	</buttons>
+
+	<items>10</items>
+
+</form>

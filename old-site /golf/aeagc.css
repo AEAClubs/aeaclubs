@@ -1,0 +1,251 @@
+UL, LI {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+}
+
+.cal{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	background-color : #FFFFDD;
+}
+
+.ttim{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.75pt;
+	background-color : #FFFFDD;
+}
+
+.ttimctr{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.75pt;
+	background-color : #FFFFDD;
+	text-align : center;
+}
+
+.calevt{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	background-color : #33CC00;
+}
+
+.caldln{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	background-color : #FF6666;
+}
+
+.rslts{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	background-color : #FFFFDD;
+}
+
+.schdl{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	background-color : #FFFFDD;
+}
+
+.sgnp{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	background-color : #FFFFDD;
+}
+
+.cour{
+	font-family : "Courier New", Courier, monospace;
+	font-size : 10pt;
+	background-color : #FFFFEE;
+}
+
+.court{
+	font-family : "Courier New", Courier, monospace;
+	font-size : 10pt;
+	background-color : #FFFFDD;
+}
+
+.twirstr{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	background-color : #FFFFDD;
+}
+
+.green66 {
+	color : #006600;
+}
+
+.green33 {
+	color : #003300;
+}
+
+.red99{
+	color : #990000;
+}
+
+.blue99{
+	color : #000099;
+}
+
+.gold{
+	color : #CC9933;
+}
+
+.bronze{
+	color : #cd7f32;
+}
+
+.jade{
+	color : #336666;
+}
+
+.white{
+	color : #ffffff;
+}
+
+BODY {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+}
+
+H1 {
+	font-size: 20pt;
+	font-weight : bold;
+	color: #003300;
+}
+
+H2 {
+	font-size: 14pt;
+	font-weight : bold;
+	color: #003300;
+}
+
+H3 {
+	font-size: 12pt;
+	font-weight : bold;
+	color: #003300;
+}
+
+H4 {
+	font-size: 11pt;
+	font-weight : bold;
+	color: #003300;
+}
+
+H5 {
+	font-size: 10pt;
+	color: #003300;
+}
+TABLE {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+}
+
+TH{
+	font-size : 10pt;
+	font-family : Arial, Helvetica, sans-serif;
+	background-color : #CCCCAA;
+}
+
+.th9{
+	font-size : 9pt;
+	font-family : Arial, Helvetica, sans-serif;
+	background-color : #CCCCAA;
+}
+
+
+.thcal {
+	font-size : 8pt;
+	font-family : Arial, Helvetica, sans-serif;
+	background-color : #CCCCAA;
+}
+
+TH.rslts {
+	font-size : 10pt;
+	font-family : Arial, Helvetica, sans-serif;
+	background-color : #CCCCAA;
+}
+
+TH.schdl {
+	font-size : 10pt;
+	font-family : Arial, Helvetica, sans-serif;
+	background-color : #CCCCAA;
+}
+
+.noqual{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	color : #999999;
+	background-color : #FFFFDD;
+}
+
+.qual{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+	color : #000000;
+	font-weight : bold;
+	background-color : #FFFFDD;
+}
+
+.pswin{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	font-weight : bold;
+	background-color : #FFFFDD;
+}
+
+.pswinctr{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	font-weight : bold;
+	background-color : #FFFFDD;
+	text-align : center;
+}
+
+.psnowin{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	background-color : #FFFFDD;
+}
+
+.psnowinctr{
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 10pt;
+	background-color : #FFFFDD;
+	text-align : center;
+}
+
+SMALL {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size : 7.5pt;
+}
+
+
+P {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+}
+
+P.bold {
+	font-family : Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	font-weight : bold;
+}
+
+.pagebreak{
+	page-break-after : always;
+}.mbrshp { font-family : Arial, Helvetica, sans-serif; font-size : 10pt; background-color : #FFFFDD; }
+.mbrshpwht { font-family : Arial, Helvetica, sans-serif; font-size : 10pt; background-color : #FFFFFF; }
+.mbrshpwhtsm { font-family : Arial, Helvetica, sans-serif; font-size : 10pt; background-color : #FFFFFF; }
+.silver66 { color : #666666; }
+.GSrslts { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; }
+.GSrsltsctr { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; text-align: center}
+.GSrsltswin { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; background-color: #CCFFCC}
+.GSrsltsctrwin { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; text-align: center ; background-color: #CCFFCC}
+.handicapsbold { font-family: "Lucida Console", "Courier New", "Monotype Corsiva", monospace; font-size: 10pt; font-style: normal ; font-weight: bold}
+.hdcp { font-family: "Lucida Console", "Courier New", "Monotype Corsiva", monospace; font-size: 10pt; font-style: normal }
+.hdcpb { font-family: "Lucida Console", "Courier New", "Monotype Corsiva", monospace; font-size: 10pt; font-style: normal ; font-weight: bold }
+.GSr { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; }
+.GSrc { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; text-align: center }
+.GSrw { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; background-color: #CCFFCC }
+.GSrwc { font-family : Arial, Helvetica, sans-serif; font-size : 9pt; ; text-align: center ; background-color: #CCFFCC }
+.GSblk { ; background-color: #CCCCAA}

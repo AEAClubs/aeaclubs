@@ -1,0 +1,10 @@
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+AuthName "Disc Golf Club Member Access" 
+AuthType Basic 
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/disc/disc.htpasswd
+AuthGroupFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/disc/disc.htgroup
+require group grp_admin
+

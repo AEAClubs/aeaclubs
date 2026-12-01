@@ -1,0 +1,43 @@
+<form>
+	
+	<title>Products List</title>
+	<border>true</border>
+	<width>580</width>
+	
+	<fields>
+		<_count header="No" suffix="." width="25" align="center" />
+		<product_name align="left" header="Name" />
+		<product_number align="center" header="Number" />
+		<product_count align="center" type="sql" header="Count">
+			<sql>
+				<vars>
+					<table import="$this->tables[transactions]" type="eval" />
+					<product import="product_id" type="field" />
+				</vars>
+
+				<query>SELECT sum(trans_inventory) FROM {TABLE} WHERE trans_product='{PRODUCT}'</query>
+				<field>sum(trans_inventory)</field>
+			</sql>
+
+		</product_count>
+
+	</fields>
+
+	<header>
+		<titles>true</titles>
+
+		<buttons>
+		</buttons>
+	</header>
+
+	<buttons>
+
+		<details onclick="" button="details" >
+			<location>index.php?sub=products&action=details&section=1&product_id={PRODUCT_ID}&returnurl={CURRENT_PAGE}</location>
+		</details>
+
+	</buttons>
+
+	<items>25</items>
+
+</form>

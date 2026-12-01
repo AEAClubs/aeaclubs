@@ -1,0 +1,7 @@
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/golf/protected/passwd
+AuthName "AEA Golf Club"
+AuthType Basic
+
+<Limit GET POST>
+require valid-user
+</Limit>

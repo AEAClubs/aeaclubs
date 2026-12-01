@@ -1,0 +1,10 @@
+<Files .htaccess>
+order allow,deny
+deny from all
+</Files>
+AuthName "AEA Gaming Club Member Access" 
+AuthType Basic 
+AuthUserFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/aeagc/aeagc.htpasswd
+AuthGroupFile /home/users/web/b1082/ipw.aeaclubs/.htpasswds/aeagc/aeagc.htgroup
+require valid-user
+
