@@ -1,0 +1,97 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+ <link rel="stylesheet" href="menu/menu_style.css" type="text/css" />
+ <link rel="stylesheet" href="aeagc.css" type="text/css" />
+ <title>AEA Gaming Club</title>
+ <meta name="keywords" content="AEA Gaming Club">
+ <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<p align="center">
+<table cellpadding=5  width="728px">
+  <tr>
+    <td>&nbsp;</td>
+    <td><a href="index.shtml"><img src="aeagc-banner.png" alt="AEAGC-Banner" width="728" height="90" border="0"></a></td>
+  </tr>
+  <tr>
+  <td width="25%" align="center" valign="top">
+  <br>
+  <div class="menu bubplastic vertical red">
+	<ul>
+		<li class="highlight"><span class="menu_r"><a href="index.shtml" target="_self"><span class="menu_ar">Home</span></a></span></li>
+		<li><span class="menu_r"><a href="bylaws.shtml" target="_self"><span class="menu_ar">Bylaws</span></a></span></li>
+		<li><span class="menu_r"><a href="resources.shtml" target="_self"><span class="menu_ar">Resources</span></a></span></li>
+		<li><span class="menu_r"><a href="inventory.shtml" target="_self"><span class="menu_ar">Inventory</span></a></span></li>
+		<li><span class="menu_r"><a href="members.shtml" target="_self"><span class="menu_ar">Members</span></a></span></li>
+		<li><span class="menu_r"><a href="officers.shtml" target="_self"><span class="menu_ar">Officers</span></a></span></li>
+	</ul>
+	<br class="clearit" />
+
+</div>
+</td>
+  <td>
+
+<table width="744" cellspacing="8" border="0" cellpadding="8">
+<tr valign=top>
+
+
+<td align="center">
+<h2><font face="Impact" color="#4d6e9f">Purpose:</font></h2>
+<p><font face="Comic Sans MS"><i>To promote gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and their friends and family.</i></font></p>
+<br>
+
+<table width="100%" cellpadding=5 cellspacing=0 border=3 bordercolor="#000000" bgcolor="#4d6e9f">
+
+<tr bgcolor="#8b2346">
+<td colspan=2 align=center><b><font color="#ffffff" size="+2" face="Comic Sans MS, Comic Sans MS Bold">Activities</font></b></td>
+</tr>
+
+<tr bgcolor="#ffffff">
+<td width="24%" align="center" bgcolor="8c8d8e"><font color="#ffffff" face="Comic Sans MS">D&amp;D Roleplaying</font></td>
+<td width="76%" align="center"><font color="#4d6e9f" face="Comic Sans MS">Monthly D&amp;D (Pathfinder edition) game led by Ron Hopkins in the world of Greyhawk.</font></td>
+</tr>
+
+<tr bgcolor="#ffffff">
+<td bgcolor="#8c8d8e" align="center"><font color="#ffffff" face="Comic Sans MS">Board Games</font></td>
+<td align="center"><font color="#4d6e9f" face="Comic Sans MS">Tuesdays 11:30-12:30 in AGO cafeteria (near ATM).  Monthly Thursday evening events in AGO cafeteria (start time around 4:30pm).</font></td>
+</tr>
+
+</table></td>
+</tr></table>
+
+<h2><font face="Impact" color="#4d6e9f">Benefits:</font></h2>
+<ul>
+<li><font face="Comic Sans MS">Comraderie and fun!  Plus you get to play those games that your spouse won't!</font></li>
+<li><font face="Comic Sans MS">Free pizza at gaming events</font></li>
+<li><font face="Comic Sans MS">$15 game convention reimbursement (once/year)</font></li>
+<li><font face="Comic Sans MS">Free figurine for roleplaying (once/year; you purchase, we reimburse, up to $10)</font></li>
+<li><font face="Comic Sans MS">Members can borrow from our impressive <a href="inventory.shtml">inventory</a> of games and supplements</font></li>
+<li><font face="Comic Sans MS">Members can choose new games to purchase for the club</font></li>
+</ul>
+
+
+<p><font face="Comic Sans MS"><b>Want to Join?</b>  Submit an <a href="AEAGC-Application.pdf">application form</a>.</font>
+</p>
+
+
+<!-- FOOTER -->
+
+<!--#INCLUDE FILE="footer.html" -->
+<p align="center"><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</p></font>
+</center>
+
+</center></td>
+</tr></table>
+</div>
+</p>
+
+</td></tr></table>
+
+</body>
+</html>

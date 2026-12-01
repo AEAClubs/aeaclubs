@@ -1,0 +1,96 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+	<title>AEA Cruising and Sailing Club</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+<table align="center" width="800"><tr><td>
+
+<!-- BANNER -->
+
+<p>
+<font size="+3" color="#CC0033" face="arial, helvetica"><b>AEA Cruising and Sailing Club</b>
+</font>
+<br><br><br>
+</p>
+
+<!-- DATA -->
+
+<table align="right" width="200" border=0>
+<tr valign="top"><td>
+<img src="images/cruising-1.jpg" alt="" width="187" height="141">
+<br><br>
+<img src="images/cruising-2.jpg" alt="" width="187" height="141">
+<br><br>
+<img src="images/cruising-3.jpg" alt="" width="187" height="141">
+</td><td>
+<img src="images/cruising-4.jpg" alt="" width="187" height="141">
+<br><br>
+<img src="images/cruising-5.jpg" alt="" width="187" height="141">
+</td></tr></table>
+
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica" size="+1"> 2013 Activity Calendar</font></b> <font face="arial, helvetica"> 
+<ul>
+<li>March xx       Land Cruise to Los Angeles YC
+<li>April xx-xx  Newport to Ensenada Race
+<li>June xx-xx  Cruise to Two Harbors
+<li>July xx      Cruise to Del Rey Yacht Club for Brunch
+<li>Aug xx       Cruise to Bahia Corinthian Yacht Club for Dinner
+<li>Sept xx       Cruise to Two Harbors
+<li>Dec xx       Annual Luncheon at Long Beach YC</ul>
+</font>
+</p>
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica" size="+1">BENEFITS OF MEMBERSHIP:</font></b>
+</p>
+
+<font face="arial, helvetica"><ol type="1">
+	<li>Sailing</li>
+  <li>Meeting other Aerospace employees and retirees interested in boating.</li>
+  </ol>
+</font>
+
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica" size="+1">YEARLY DUES: </font></b>
+<br><font face="arial, helvetica">Aerospace Employees/Retirees $10/yr
+<br><font face="arial, helvetica">All Others $10/yr
+</font></p>
+
+
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica" size="+1">OFFICERS:</font></b>
+</p>
+
+<font face="arial, helvetica"><ul>
+	<li><b>Commodore</b>: Don Cohen</li>
+	<li><b>Vice Commodore</b>: Jim Elliott</li>
+	<li><b>Rear Commodore</b>: Lisa Falk</li>
+	<li><b>Purser</b>: Pete Swanson</li>
+</ul>
+</font>
+            
+
+<p><img src="../images/pdf.gif" id="pdf" width="15" height="16"> <font face="arial, helvetica">Bylaws</font>
+</p>
+
+            
+
+<!-- FOOTER -->
+<br clear="all">
+<hr size=1>
+<div align="center"><font size="-1" face="arial, helvetica">
+<b>Webmaster</b>: <a href="mailto:don_cohen@ieee.org">Don Cohen</a>
+<br>Copyright &copy; Aerospace Employees' Association
+</font></div>
+
+</td></tr></table>
+
+</body>
+</html>
