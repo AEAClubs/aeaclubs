@@ -1,0 +1,96 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<title>AEA Gaming Club</title>
+   <meta name="keywords" content="AEA Gaming Club">
+   <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<center>
+<table  width="728"><tr><td><center>
+<a href="index.shtml"><img src="aeagc-banner.png" alt="AEAGC-Banner" width="728" height="90" border="0"></a></center>
+<br>
+
+<center>
+<table width="744" cellspacing="8" border="0" cellpadding="8">
+<tr valign=top>
+
+<td align=center width=100 bgcolor="#660000">
+<font size="+2" color="#8b2346"><b><a href="members.shtml"><font color="#ffffff">Members</font></a></b></font>
+<br><br>
+<font size="+2" color="#8b2346"><b><a href="officers.shtml"><font color="#ffffff">Officers</font></a></b></font>
+<br><br>
+<font size="+2" color="#8b2346"><b><a href="inventory.shtml"><font color="#ffffff">Inventory</font></a></b></font>
+<br><br>
+<font size="+2" color="#8b2346"><b><a href="resources.shtml"><font color="#ffffff">Resources</font></a></b></font>
+<br><br>
+<font size="+2" color="#8b2346"><b><a href="bylaws.shtml"><font color="#ffffff">Bylaws</font></a></b></font>
+</td>
+
+<td>
+
+
+<h2>Purpose:</h2>
+<p><i>To promote gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and their friends and family.</i></p>
+<br>
+<h2>Benefits:</h2>
+</center>
+<ul>
+<li><p>Free pizza at roleplaying events</li>
+<li>$15 game convention reimbursement (once/year)</li>
+<li>Free figurine for roleplaying (once/year; you purchase, we reimburse, up to $10)</li>
+<li>Members can borrow from our impressive inventory of games and supplements</li>
+<li>Members can choose new games to purchase for the club</li></p>
+</ul>
+
+
+<table width="95%" cellpadding=4 cellspacing=1 border=0 bgcolor="#FFFFFF">
+
+<tr bgcolor="#4d6e9f">
+<td colspan=2 align=center><b><font size="+1" color="#FFFFFF">Activities</font></b></td>
+</tr>
+
+<tr bgcolor="#8c8d8e">
+<td><b>D&amp;D Roleplaying</b></td>
+<td align="left">Monthly AD&amp;D (Pathfinder edition) game led by Ron Hopkins in the world of Greyhawk.</td>
+</tr>
+
+<tr bgcolor="#8c8d8e">
+<td><b>Board Games</b></td>
+<td align="left">Lunch time, evening, and weekend board game sessions are held occasionally or by request.  Railroad board games are generally held on Prez Day, Memorial Day, and Labor Day.</td>
+</tr>
+
+<tr bgcolor="#8c8d8e">
+<td><b>Computer Games</b></td>
+<td align="left">A couple of computer games are available for checkout, including Neverwinter Nights.</td>
+</tr>
+
+</table>
+
+
+</td></tr></table>
+
+
+
+</center>
+</td>
+
+</tr></table>
+</div>
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+<br>
+
+</body>
+</html>

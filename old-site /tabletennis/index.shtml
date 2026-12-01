@@ -1,0 +1,72 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+	<title>AEA Table Tennis</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+<table align="center" width="750"><tr><td>
+
+<!-- BANNER -->
+
+<div align="center">
+<img src="tabletennis.gif" width="373" height="150" alt="AEA Table Tennis">
+<br><br>
+<font size="+3" color="#CC0033" face="arial, helvetica"><b>AEA Table Tennis Club</b>
+</font>
+<br><br><br>
+</div>
+
+<!-- DATA -->
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica">BENEFITS OF MEMBERSHIP IN AEA TABLE TENNIS CLUB:</font></b>
+</p>
+
+<font face="arial, helvetica"><ol type="1">
+	<li>Table tennis practice, games, and tournaments, with quality equipment and quality players!</li>
+	<li>40% discounts (up to $30 per year) on purchasing your own equipment!</li>
+	<li>Video and book library for fun and improvement!</li>
+	<li>Professional coaching sessions!</li>
+</ol>
+</font>
+
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica">YEARLY DUES: </font></b> <font face="arial, helvetica">$10</font>
+</p>
+
+
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica">OFFICERS:</font></b>
+</p>
+
+<font face="arial, helvetica"><ul>
+	<li><b>President</b>: Leo Marcus X64541</li>
+	<li><b>Vice-President</b>: Andy Wu X60437</li>
+	<li><b>Treasurer</b>: Vinod Kapoor X66248</li>
+</ul>
+</font>
+
+<p>
+<b><font color="#CC0033" face="arial, helvetica">LINKS:</font></b>
+</p>
+
+<font face="arial, helvetica">
+<ul>
+	<li>USA Table Tennis Association - <a href="http://www.usatt.org/">http://www.usatt.org/</a></li>
+	<li>Equipment purchase - <a href="http://www.paddlepalace.com/">http://www.paddlepalace.com/</a></li>
+</ul>
+</font>
+
+<!-- FOOTER -->
+<hr size=1>
+<div align="center"><font size="-1" face="arial, helvetica">Copyright &copy; 2003, Aerospace Employees' Association
+</font></div>
+
+</td></tr></table>
+
+</body>
+</html>

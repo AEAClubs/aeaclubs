@@ -1,0 +1,51 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<title>AEA Wargamers Club Calendar</title>
+   <meta name="keywords" content="AEA Wargamers Club Calendar">
+   <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<center>
+<table  width="600"><tr><td><center>
+<a href="index.shtml"><img src="banner.jpg" alt="AEA Wargamers" width="600" height="60" border="0"></a></center>
+<br><br>
+
+<!-- TITLE -->
+<center><font size="+2" face="Arial,Helvetica,Verdana"><b><i>Calendar</i></b></font>
+</center>
+<br><br>
+
+
+<center>
+<table cellpadding=5 cellspacing=1 bgcolor="#FFFFFF" border=0>
+<tr bgcolor="#FF9966"><th>Date</th><th>Event</th></tr>
+
+<tr><td bgcolor="#FFDDDD" align=center>Ongoing</td><td bgcolor="#FFDDDD"> Cthulu campaign gamemastered by Ron Hopkins.  Contact <a href="mailto:Ron.Hopkins@aero.org">Ron Hopkins</a> for info.</td></tr>
+
+<tr><td bgcolor="#FFDDDD" align=center>Ongoing</td><td bgcolor="#FFDDDD"> 3rd Edition AD&amp;D campaign gamemastered by Ron Hopkins.  Contact <a href="mailto:Ron.Hopkins@aero.org">Ron Hopkins</a> for info.</td></tr>
+
+<tr><td bgcolor="#FFDDDD" align=center>Ongoing</td><td bgcolor="#FFDDDD"> Monthly game nights are still being held sporadically.  Contact <a href="mailto:Mark.Mueller@aero.org">Mark Mueller</a> for info.</td></tr>
+
+<tr><td bgcolor="#FFDDDD" align=center>Ongoing</td><td bgcolor="#FFDDDD"> Weekly lunchtime games at Aerospace.  Contact <a href="mailto:Daniel.Faigin@aero.org">Daniel Faigin</a> for info.</td></tr>
+
+
+
+</table>
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+<br>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+	<title>AEA Tai Chi Club - Yang Style Long Form</title>
+	<link type="text/css" rel="stylesheet" href="style.css">
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<!--#include file="header.html"-->
+
+<br><br>
+<h1 align="center">Simplified 24 Form (Yang Style)  </h1>
+<br>
+
+<h3 align="left">The Names and Order of Taijiquan Postures
+</h3>
+
+<ol>
+<li>Commencing Form 
+<li>Part the Wild Horse's Mane on Both Sides 
+<li>White Crane Spreads Wings 
+<li>Brush Knee with Twist Step on Both Sides
+<li>Hand Strums the Lute  <br>
+<li>Step Back and whirl Arms on Both Sides 
+<li>Grasp the Bird's Tail - Left Side 
+<li>Grasp the Bird's Tail - Right Side
+<li>Single Whip <br>
+<li>Wave Hands Like Clouds 
+<li>Single Whip
+<li>High Pat on Horse 
+<li>Kick With Right Heel
+<li>Strike Opponent's Ears with Both Fists 
+<li>Turn And Kick with Left Heel <br>
+<li>Golden Rooster Stands on One Leg - Left Side 
+<li>Golden Rooster Stands on One Leg - Right Side
+<li>Work at Shuttles on Both Sides
+<li>Needle at the Sea Bottom 
+<li>Flash the Arm 
+<li>Turn, Deflect Downward, Parry and Punch 
+<li>Apparent Close-up 
+<li>Cross Hands 
+<li>Closing Form 
+</ol>
+
+
+        <div align="center"><br>
+          Last Modified: 
+          <!--#config timefmt="%B %d, %Y"-->
+          <!--#echo var="LAST_MODIFIED"-->
+          <!--#include file="footer.html"-->
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+        "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+	<title>AEA Tai Chi Club</title>
+	<link type="text/css" rel="stylesheet" href="style.css">
+</head>
+
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+
+<!--#include file="header.html"-->
+
+<br><br><h1 align="center">Welcome to the AEA Tai Chi Club</h1><br><br>
+
+
+<!--#include file="copyright.html"-->
+<br>Last Modified: <!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+
+<!--#include file="footer.html"-->
+
+</body>
+</html>

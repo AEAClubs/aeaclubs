@@ -1,0 +1,97 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+			"http://www.w3.org/TR/REC-html40/loose.dtd">
+<html>
+<head>
+	<title>AEA Wargamers Club Officers</title>
+   <meta name="keywords" content="AEA Wargamers Club Officers">
+   <meta name="description" content="Promoting gaming opportunities and resources to employees of The Aerospace Corporation, Los Angeles Air Force Base, and the community-at-large.">
+</head>
+<body bgcolor="#FFFFFF">
+
+<!-- BANNER -->
+<center>
+<table  width="600"><tr><td><center>
+<a href="index.shtml"><img src="banner.jpg" alt="AEA Wargamers" width="600" height="60" border="0"></a></center>
+<br><br>
+
+<!-- TITLE -->
+<center><font size="+2" face="Arial,Helvetica,Verdana"><b><i>Officers</i></b></font>
+</center>
+<br><br>
+
+
+<center>
+<table border=0 cellspacing=8>
+<tr>
+<td>
+<img src="images/desain.gif" alt="John Desain" width=190 height=200 border=1 hspace=10>
+</td>
+<td>
+<img src="images/sexton.jpg" alt="Steve Sexton" width=190 height=200 border=1 hspace=10>
+</td>
+</tr>
+<tr valign=top>
+<td align=center><b>President</b><br><a href="mailto:John.Desain@aero.org">John Desain</a><br>M2-341<br><br></td>
+<td align=center><b>Vice President</b><br><a href="mailto:Steven.Sexton@aero.org">Steve Sexton</a><br>M4-956</td>
+</tr>
+<tr>
+<td>
+<img src="images/mueller.jpg" alt="Mark Mueller" width=190 height=200 border=1 hspace=10>
+</td>
+<td>
+<img src="images/kern.jpg" alt="J.C. Kern" width=190 height=200 border=1 hspace=10>
+</td>
+</tr>
+<tr valign=top>
+<td align=center><b>Secretary</b><br><a href="mailto:Mark.Mueller@aero.org">Mark Mueller</a><br>M4-970<br><br></td>
+<td align=center><b>Treasurer</b><br><a href="mailto:Jeffrey.C.Kern@aero.org">J.C. Kern</a><br>M1-010</td>
+</tr>
+</table>
+</center>
+<br><br>
+
+
+<p>Elections are held at the beginning of each fiscal year in October.</p>
+
+<!-- Presidents -->
+<!-- TITLE -->
+<br><br>
+<center>
+<font size="5" face="Arial,Helvetica"><b>Former Presidents</b></font>
+<br><br>
+<table border="0" cellpadding="5" cellpadding=0 cellspacing=0 width="90%">
+<tr bgcolor="#BBBBBB">
+<td width="50"><b><font color="#880000">Year</font></b></td>
+<td><b><font color="#880000">President</font></b></td>
+<td width="50"><b><font color="#880000">Year</font></b></td>
+<td><b><font color="#880000">President</font></b></td>
+</tr>
+<tr>
+<td><font size=-1 face="arial,helvetica">2005-Present</font></td>
+<td><font size=-1 face="arial,helvetica">John Desain</font></td>
+<td><font size=-1 face="arial,helvetica">2000-2004</font></td>
+<td><font size=-1 face="arial,helvetica">Tenna Tucker</font></td>
+</tr><tr>
+<td><font size=-1 face="arial,helvetica">1995-2000</font></td>
+<td><font size=-1 face="arial,helvetica">David Bearden</font></td>
+<td><font size=-1 face="arial,helvetica">&nbsp;</font></td>
+<td><font size=-1 face="arial,helvetica">&nbsp;</font></td>
+</tr>
+</table>
+</center>
+<br><br>
+
+
+
+<!-- FOOTER -->
+<!--#INCLUDE FILE="footer.html" -->
+</td></tr></table>
+
+<center><font size="-1"><b>Last Modified:</b> 
+<!--#config timefmt="%B %d, %Y"--> <!--#echo var="LAST_MODIFIED"-->
+</font>
+</center>
+<br>
+
+</body>
+</html>

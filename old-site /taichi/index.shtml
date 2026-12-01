@@ -1,0 +1,250 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+<meta name="viewport" content="width = device-width, initial-scale = 1.00, minimum-scale = 0.25, maximum-scale = 1.60">
+<meta name="generator" content="Freeway Pro 7.1.3">
+<style type="text/css">
+<!--
+body { color:#333; font-family:'Merriweather',Helvetica,serif; font-weight: 300; font-size:14px; margin-top:0px; margin:0px; background-color:#fff; background-image:url(Resources/darkbg.jpg); height:100% }
+html { height:100% }
+form { margin:0px }
+body > form { height:100% }
+img { margin:0px; border-style:none }
+button { margin:0px; border-style:none; padding:0px; background-color:transparent; vertical-align:top }
+table { empty-cells:hide }
+td { padding:0px }
+.f-sp { font-size:1px; visibility:hidden }
+.f-lp { margin-bottom:0px }
+.f-fp { margin-top:0px }
+.f-cf:before,.f-cf:after { content:" "; display:table }
+.f-cf { _zoom:1 }
+.f-cf:after { clear:both }
+a:link { color:#758295 }
+a:visited { color:#758295 }
+a:hover { color:#910f0c }
+a:active { color:#910f0c }
+body { color:#333; font-family:'Merriweather',Helvetica,serif; font-weight: 300; font-size:14px; margin-top:0px }
+em { font-style:italic }
+h1 { color:#2b405e; font-family:'Merriweather',Helvetica,serif; font-weight: 700; font-size:22px; text-align:left; font-weight:normal }
+h1:first-child { margin-top:0px }
+h2 { color:#758295; font-family:'Merriweather',Helvetica,serif; font-weight: 300; font-size:22px; margin-top:0px; margin-bottom:0px }
+h2:first-child { margin-top:0px }
+strong { font-weight:bold }
+.logo-title { color:#2b405e; font-family:'Merriweather',Helvetica,serif; font-weight: 700; font-size:50px; margin-top:0px; margin-bottom:0px }
+.style10 { font-family:Arial,Helvetica,sans-serif }
+.logo-subtitle { color:#910f0c; font-family:'Merriweather',Helvetica,serif; font-weight: 300; font-size:16px; margin-top:0px; margin-bottom:0px }
+.style11 { color:#000; font-family:Arial,Helvetica,sans-serif }
+.navigation { font-family:'Merriweather',Helvetica,serif; font-weight: 300; font-size:16px; text-align:center }
+h1.style2 { color:#2b405e; font-family:'Merriweather',Helvetica,serif; font-weight: 700; font-size:22px; text-align:left; font-weight:normal }
+h1:first-child { margin-top:0px }
+.style49 { font-family:Arial,Helvetica,sans-serif; font-size:36px }
+.style14 { font-family:Arial,Helvetica,sans-serif }
+.white { color:#fff }
+.footer { text-align:right }
+#PageDiv { position:relative; min-height:100% }
+#page-wrapper.f-ms { z-index:0 }
+#header.f-ms { position:relative; width:992px; z-index:0; padding:4px; margin:20px auto }
+#header_tl.f-ms { position:absolute; left:0px; top:0px; width:4px; height:4px; z-index:0; background-image:url(Resources/0.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_t.f-ms { position:absolute; left:4px; top:0px; right:4px; height:4px; z-index:0; background-image:url(Resources/0a.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_tr.f-ms { position:absolute; width:4px; top:0px; right:0px; height:4px; z-index:0; background-image:url(Resources/0b.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_l.f-ms { position:absolute; left:0px; top:4px; width:4px; bottom:4px; z-index:0; background-image:url(Resources/0c.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_r.f-ms { position:absolute; width:4px; top:4px; right:0px; bottom:4px; z-index:0; background-image:url(Resources/0c.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_bl.f-ms { position:absolute; left:0px; height:4px; width:4px; bottom:0px; z-index:0; background-image:url(Resources/0d.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_b.f-ms { position:absolute; left:4px; height:4px; right:4px; bottom:0px; z-index:0; background-image:url(Resources/0a.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_br.f-ms { position:absolute; width:4px; height:4px; right:0px; bottom:0px; z-index:0; background-image:url(Resources/0e.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#header_m.f-ms { position:relative; padding:20px; background-image:url(Resources/0f.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#menu1.f-ms { width:50%; z-index:0; float:left }
+#navigation.f-ms { width:50%; z-index:0; float:right; margin-top:20px }
+#body.f-ms { position:relative; width:992px; z-index:0; padding:4px; margin:20px auto }
+#body_tl.f-ms { position:absolute; left:0px; top:0px; width:4px; height:4px; z-index:0; background-image:url(Resources/0.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_t.f-ms { position:absolute; left:4px; top:0px; right:4px; height:4px; z-index:0; background-image:url(Resources/0a.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_tr.f-ms { position:absolute; width:4px; top:0px; right:0px; height:4px; z-index:0; background-image:url(Resources/0b.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_l.f-ms { position:absolute; left:0px; top:4px; width:4px; bottom:4px; z-index:0; background-image:url(Resources/0c.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_r.f-ms { position:absolute; width:4px; top:4px; right:0px; bottom:4px; z-index:0; background-image:url(Resources/0c.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_bl.f-ms { position:absolute; left:0px; height:4px; width:4px; bottom:0px; z-index:0; background-image:url(Resources/0d.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_b.f-ms { position:absolute; left:4px; height:4px; right:4px; bottom:0px; z-index:0; background-image:url(Resources/0a.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_br.f-ms { position:absolute; width:4px; height:4px; right:0px; bottom:0px; z-index:0; background-image:url(Resources/0e.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#body_m.f-ms { position:relative; padding:20px; background-image:url(Resources/0f.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#image.f-ms { width:99%; border:solid #2b405e 1px; overflow:hidden }
+#content-wrapper1.f-ms { z-index:0 }
+#text1.f-ms { z-index:0; padding:10px; background-color:#cbd8e7; border:solid #2b405e 1px }
+#item1 { width:44%; z-index:0; float:left; padding:3% }
+#text3 { width:43.68%; z-index:0; float:left; padding:3% }
+#footer { position:relative; width:992px; z-index:0; padding:4px; margin-left:auto; margin-top:20px; margin-right:auto }
+#footer_tl { position:absolute; left:0px; top:0px; width:4px; height:4px; z-index:0; background-image:url(Resources/0g.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_t { position:absolute; left:4px; top:0px; right:4px; height:4px; z-index:0; background-image:url(Resources/0h.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_tr { position:absolute; width:4px; top:0px; right:0px; height:4px; z-index:0; background-image:url(Resources/0i.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_l { position:absolute; left:0px; top:4px; width:4px; bottom:4px; z-index:0; background-image:url(Resources/0j.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_r { position:absolute; width:4px; top:4px; right:0px; bottom:4px; z-index:0; background-image:url(Resources/0j.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_bl { position:absolute; left:0px; height:4px; width:4px; bottom:0px; z-index:0; background-image:url(Resources/0k.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_b { position:absolute; left:4px; height:4px; right:4px; bottom:0px; z-index:0; background-image:url(Resources/0h.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_br { position:absolute; width:4px; height:4px; right:0px; bottom:0px; z-index:0; background-image:url(Resources/0l.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#footer_m { position:relative; padding:20px; background-image:url(Resources/0m.png); background-position:left top; background-size:auto; background-repeat:repeat; background-attachment:scroll }
+#column1 { width:28%; z-index:0; float:left; padding:2%; border:dotted #fff 1px }
+#dragonS.f-ms { float:left; margin:5px }
+#column2 { width:28%; z-index:0; float:left; padding:2%; margin-left:1.5%; margin-right:1.5%; border:dotted #fff 1px }
+#YinYangFramedS.f-ms { float:left; margin:5px }
+#column3 { width:28%; z-index:0; float:left; padding:2%; border:dotted #fff 1px }
+#taichiSbw.f-ms { float:left; margin:5px }
+#copyright { width:960px; z-index:0; padding:20px; margin-left:auto; margin-right:auto }
+#navigation { height:auto; overflow:visible; position:relative }
+#fwNav1 { float:right; padding:0; margin:0; list-style:none }
+#fwNav1 .fwNavItem { width:auto; position:relative; float:left; margin:0; padding:0; border-right:1px solid #CCCCCC; border-top:0; border-bottom:0; border-left:1px solid #FFFFFF }
+#fwNav1 .fwNavItem a { display:block; color:#758295; text-decoration:none; padding:10px 10px 10px 10px }
+#fwNav1 .fwFirstChild { border-left:0 }
+#fwNav1 .fwLastChild { border-right:0 }
+#fwNav1 .fwNavItem a:hover, #fwNav1 .fwNavItem span a:hover, #fwNav1 .fwNavItem a:focus { color:#2B405E; text-decoration:none }
+#fwNav1 .fwNavItem a:active { color:#2B405E; text-decoration:none }
+#fwNav1-toggle, .fwNav1-toggle-label { display:none }
+.fwNav1-toggle-label { width:30px; height:30px; overflow:hidden; background-image:url('Resources/menu-3-black.png'); background-repeat:no-repeat; background-size:100%; float:right }
+#fwNav1 .fwNavItem a.fwCurrent, #fwNav1 .fwNavItem a.fwCurrent:hover { display:block; color:#910F0C; font-weight:normal }
+@media screen and (max-width:1024px)
+{
+	#header.f-ms { width:740px }
+	#body.f-ms { width:740px }
+	#footer { width:740px }
+	#copyright { width:708px }
+	#fwNav1 { width:100%; right:0; left:0; margin-top:0px }
+	#fwNav1 .fwNavItem { box-sizing:border-box; float:none; overflow:hidden; width:100%; border-bottom:1px solid #CCCCCC; border-right:0; border-top:1px solid #FFFFFF; border-left:0 }
+	#fwNav1 .fwNavItem a { padding-top:20px; padding-bottom:20px; padding-left:20px; padding-right:20px }
+	#fwNav1 .fwFirstChild { border-top:0 }
+	#fwNav1 .fwLastChild { border-bottom:0 }
+	.fwNav1-toggle-label { display:block; position:relative; cursor:pointer; -webkit-touch-callout:none; -webkit-user-select:none; user-select:none }
+	.fwNavContainer1 { display:none; position:fixed; width:100%; top:0; right:0; bottom:0; left:100%; margin-right:-100%; background-color:#CBD8E7; -webkit-overflow-scrolling:touch; overflow:auto; float:none; -webkit-transition:.2s ease-out margin, .2s ease-out left; -moz-transition:.2s ease-out margin, .2s ease-out left; -ms-transition:.2s ease-out margin, .2s ease-out left; -o-transition:.2s ease-out margin, .2s ease-out left; transition:.2s ease-out margin, .2s ease-out left }
+	.fwNav1-toggle-close { margin:20px 20px 20px 20px }
+	.fwNavContainer1.fwMenuOn { margin-right:0; left:0 }
+}
+@media screen and (max-width:768px)
+{
+	#header.f-ms { width:472px }
+	#menu1.f-ms { width:auto; float:none }
+	#navigation.f-ms { width:auto; float:none; margin-top:0px }
+	#body.f-ms { width:472px }
+	#item1 { width:auto; float:none }
+	#text3 { width:auto; float:none }
+	#footer { width:472px; height:499px }
+	#column1 { width:auto; float:none }
+	#column2 { width:auto; float:none; margin:20px 0px }
+	#column3 { width:auto; float:none }
+	#copyright { width:440px }
+}
+@media screen and (max-width:480px)
+{
+	.style49 { font-weight:bold }
+	.footer { text-align:center }
+	#header.f-ms { width:312px }
+	#body.f-ms { width:312px }
+	#image.f-ms { width:97.56% }
+	#footer { width:312px; height:auto }
+	#copyright { width:280px }
+}
+@media screen and (max-width:320px)
+{
+	#header.f-ms { width:88.67% }
+	#body.f-ms { width:88.67% }
+	#footer { width:88.67% }
+	#copyright { width:86% }
+}
+-->
+</style>
+<!--[if lt IE 9]>
+<script src="Resources/html5shiv.js"></script>
+<![endif]-->
+<link href='http://fonts.googleapis.com/css?family=Merriweather:300,700' rel='stylesheet' type='text/css'>
+
+<!-- http://www.google.com/fonts#UsePlace:use/Collection:Merriweather:300,700 -->
+</head>
+<body>
+<div id="PageDiv" class="f-cf">
+	<div id="page-wrapper" class="f-cf f-ms"><div id="header" class="f-cf f-ms"><div id="header_tl" class="f-ms"></div>
+			<div id="header_t" class="f-ms"></div>
+			<div id="header_tr" class="f-ms"></div>
+			<div id="header_l" class="f-ms"></div>
+			<div id="header_r" class="f-ms"></div>
+			<div id="header_bl" class="f-ms"></div>
+			<div id="header_b" class="f-ms"></div>
+			<div id="header_br" class="f-ms"></div>
+			<div id="header_m" class="f-cf f-ms">
+				<div id="menu1" class="f-ms"><p class="logo-title"><span class="style10"><strong>AEA Tai Chi Club</strong></span></p>
+					<p class="logo-subtitle"><span class="style11">Our club primarily practices Yang Style T'ai Chi Ch'uan and related Qigong forms. Our members and friends also practice Wu Style, Chen style T'ai Chi Ch'uan, Ba Gua Zhang, Xing Yi Quan and Yi Quan.</span></p>
+				</div>
+				<div id="navigation" class="f-ms"><input type="checkbox" id="fwNav1-toggle">
+					<label for="fwNav1-toggle" class="fwNav1-toggle-label"></label>
+					<div class="fwNavContainer1">
+						<label for="fwNav1-toggle" class="fwNav1-toggle-label fwNav1-toggle-close"></label>
+						<ul class="navigation f-fp f-lp" id="fwNav1">
+							<li class="fwFirstChild fwNavItem"><a href="#nil" class="fwCurrent"><span class="style10" style="text-decoration:none">Home</span></a></li>
+							<li class="fwNavItem"><a href="news.html"><span class="style10" style="text-decoration:none">News</span></a></li>
+							<li class="fwNavItem"><a href="about.html"><span class="style10" style="text-decoration:none">About</span></a></li>
+							<li class="fwNavItem"><a href="gallery.html"><span class="style10" style="text-decoration:none">Gallery</span></a></li>
+							<li class="fwNavItem"><a href="contact.html"><span class="style10" style="text-decoration:none">Contact</span></a></li>
+							<li class="fwNavItem"><a href="resources.html"><span class="style10" style="text-decoration:none">Resources</span></a></li>
+							<li class="fwNavItem"><a href="bylaws.html"><span class="style10" style="text-decoration:none">Bylaws</span></a></li>
+							<li class="fwNavItem"><a href="officers.html"><span class="style10" style="text-decoration:none">Officers</span></a></li>
+							<li class="fwLastChild fwNavItem"><a href="contact.html"><span class="style10" style="text-decoration:none">Membership</span></a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="body" class="f-cf f-ms"><div id="body_tl" class="f-ms"></div>
+			<div id="body_t" class="f-ms"></div>
+			<div id="body_tr" class="f-ms"></div>
+			<div id="body_l" class="f-ms"></div>
+			<div id="body_r" class="f-ms"></div>
+			<div id="body_bl" class="f-ms"></div>
+			<div id="body_b" class="f-ms"></div>
+			<div id="body_br" class="f-ms"></div>
+			<div id="body_m" class="f-ms">
+				<p class="f-fp"><img id="image" class="f-ms" src="Resources/swimming.jpg" alt="image"></p>
+				<div id="content-wrapper1" class="f-cf f-ms"><div id="text1" class="f-cf f-ms"><h1 class="style2 f-fp"><span class="style49">HOME</span></h1>
+						<h1 class="style2 f-lp"><span class="style10">In addition to being one of the main branches of Chinese kung fu, Tai Chi Chuan is well known as effective practice for stress reduction and health improvement.</span></h1>
+					</div>
+					<div id="item1"><p class="f-fp f-lp"><span class="style14">internal Chinese martial arts) has a long tradition. In the 1930's Yang style became extemely popular as a set of health exercises. Many of the students of Yang style from this period have developed their own separate styles, Dong, Cheng Man Ching styles and so on. Yang style split from Chen style in the late 1800's. The Sun, Wu, and Wu/Hou styles arose from either Yang or Chen styles, or both. The Chen family style Taichichuan originated with ninth generation family member Chen Wang Ting in the middle of the 1640's about the time of the fall of the Ming Dynasty. Before the emergence of Chen style Tai Chi Chuan, there was another practice associated with the Taoist temple of Wudang mountain. Some people think that the emphasis on five styles of Taijiquan predates Chen style -- all the way back to Tai Chi practices derived from breathing exercises recorded as drawings going back at least as far as 200 BC.  </span></p>
+					</div>
+					<div id="text3"><h2><strong><span class="style10">BENEFITS OF PRACTICE</span></strong></h2>
+						<p><span class="style10">Tai Chi has sometimes been described as joint yoga because of the character of the movements. Tai Chi has elements of Qigong, standing and moving meditation. As a martial art, Tai Chi Chuan is built on balance, body structure, relaxation and patience. It is also built on &quot;chi&quot; (&quot;qi&quot;) which might be described as the unifying component (&quot;intention&quot;) that integrates the physical (substantial - e.g., body) and the nonphysical (insubstantial - e.g., mind). </span></p>
+						<p class="f-lp"><span class="style10">At high levels Tai Chi Chuan is an extremely effective martial art, but it can take a very long time to learn. These and other aspects of Tai Chi make the practice of Tai Chi Chuan a life style choice rather than a crash course of self-defense techniques or quick fix set of health exercises.</span></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="footer" class="f-cf"><div id="footer_tl"></div>
+			<div id="footer_t"></div>
+			<div id="footer_tr"></div>
+			<div id="footer_l"></div>
+			<div id="footer_r"></div>
+			<div id="footer_bl"></div>
+			<div id="footer_b"></div>
+			<div id="footer_br"></div>
+			<div id="footer_m" class="f-cf">
+				<div id="column1"><h2><img id="dragonS" class="f-ms" src="Resources/dragonS.jpg" alt="dragonS"> <span class="style10"><strong><a href="index.shtml">Support</a></strong></span></h2>
+					<p class="f-lp"><span class="white"><span class="style10"><a href="index.shtml">Home</a>, <a href="yangstylelongfor.html">Yang Long Form</a>, <a href="yangstyleswordfo.html">Yang Sword Form</a>, <a href="../resources.html">Resources (Books &amp; Links)</a></span></span></p>
+				</div>
+				<div id="column2"><h2><img id="YinYangFramedS" class="f-ms" src="Resources/YinYangFramedS.jpg" alt="YinYangFramedS"><span class="style10"><strong> Resouces</strong></span></h2>
+					<p class="f-lp"><span class="white"><span class="style10"><a href="practice.html">Practice</a>, <a href="classes.html">Classes</a>, <a href="officers.html">Officers</a>, <a href="bylaws.html">Bylaws,</a> <a href="membership.html">Membership</a></span></span></p>
+				</div>
+				<div id="column3"><h2><img id="taichiSbw" class="f-ms" src="Resources/taichiS_bw.jpg" alt="taichiSbw"> <span class="style10"><strong>News </strong></span></h2>
+					<p class="f-lp"><span class="white"><span class="style10"><a href="about.html">About</a>, <a href="news.html">Workshops</a>, <a href="gallery.html">Gallery</a>, <a href="contact.html">Contact</a>, <a href="news.html">News</a></span></span></p>
+				</div>
+			</div>
+		</div>
+		<div id="copyright" class="f-cf"><p class="footer f-fp f-lp">© Copyright 2016 by AEA Tai Chi Club | All Rights Reserved</p>
+		</div>
+	</div>
+</div>
+<script src="Resources/fwResponsiveMenus.js"></script>
+<script type="text/javascript">//<![CDATA[
+
+fwShowHideMenu("navigation", 1024);
+fwAddListener(document.getElementById("fwNav1-toggle"), "click", function(){
+	fwToggleMenu(this);
+});
+fwAddListener(window, "resize", function() {
+    fwShowHideMenu("navigation", 1024);
+});
+
+//]]></script></body>
+</html>
