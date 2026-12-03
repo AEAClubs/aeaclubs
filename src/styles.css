@@ -19,7 +19,7 @@
  */
 
 @theme inline {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
   /* AEA blue, sampled from the logo background so the logo sits flush on the header. */
   --color-brand: oklch(0.495 0.084 256.3);
   --color-brand-dark: oklch(0.429 0.078 258.3);
