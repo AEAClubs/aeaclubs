@@ -1,12 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, Menu, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import logo from "@/assets/aea-logo.png";
 import { CONTACT_EMAIL, mailto } from "@/data/aea";
 import { cn } from "@/lib/utils";
 
 /** Page-width wrapper shared by the header, footer and every section. */
-export const container = "mx-auto w-full max-w-[1360px] px-6 lg:px-10";
+export const container = "mx-auto w-full max-w-[1280px] px-4 md:px-16";
 
 const navItems = [
   { to: "/", label: "Home" },
@@ -17,11 +16,19 @@ const navItems = [
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+  const focusRing =
+    "focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white";
 
   return (
     <header className="sticky top-0 z-50 bg-brand text-white">
-      <div className={cn(container, "flex h-20.25 items-center justify-between gap-6")}>
-        <Link to="/" onClick={() => setOpen(false)} className="shrink-0">
+      <div
+        className={cn(
+          container,
+          "flex min-h-16 flex-wrap items-center justify-between gap-x-6 md:min-h-18",
+        )}
+      >
+        <Link to="/" onClick={close} className={cn("shrink-0", focusRing)}>
           <img
             src={logo}
             alt="Aerospace Employees Association"
@@ -31,119 +38,68 @@ export function SiteHeader() {
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-9 md:flex">
-          {navItems.map((item) => (
-            <Link
-              key={item.to}
-              to={item.to}
-              activeOptions={{ exact: item.to === "/" }}
-              activeProps={{ className: "text-white" }}
-              inactiveProps={{ className: "text-white/80" }}
-              className="text-xs font-medium uppercase tracking-[0.2em] transition-colors hover:text-white"
-            >
-              {item.label}
-            </Link>
-          ))}
-          <a
-            href={mailto(CONTACT_EMAIL)}
-            className="rounded-full bg-white px-5 py-3 text-xs font-medium uppercase tracking-[0.2em] text-brand transition-colors hover:bg-white/90"
-          >
-            Contact
-          </a>
-        </nav>
-
         <button
           type="button"
           onClick={() => setOpen((value) => !value)}
           aria-expanded={open}
-          aria-controls="mobile-nav"
-          aria-label={open ? "Close menu" : "Open menu"}
-          className="-mr-2 rounded-full p-2 text-white md:hidden"
+          aria-controls="main-nav"
+          className={cn(
+            "cursor-pointer rounded-[4px] border border-white/50 px-3.5 py-1.5 md:hidden",
+            focusRing,
+          )}
         >
-          {open ? <X className="size-6" /> : <Menu className="size-6" />}
+          Menu
         </button>
-      </div>
 
-      {open && (
-        <nav id="mobile-nav" aria-label="Main" className="border-t border-white/15 md:hidden">
-          <div className={cn(container, "flex flex-col gap-1 py-4")}>
+        <nav
+          id="main-nav"
+          aria-label="Main"
+          className={cn("w-full md:block md:w-auto", open ? "block" : "hidden")}
+        >
+          <ul className="flex flex-col gap-2 pb-4 pt-2 md:flex-row md:gap-8 md:p-0">
             {navItems.map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                onClick={() => setOpen(false)}
-                activeOptions={{ exact: item.to === "/" }}
-                activeProps={{ className: "text-white" }}
-                inactiveProps={{ className: "text-white/70" }}
-                className="py-2 text-sm font-medium uppercase tracking-[0.2em]"
-              >
-                {item.label}
-              </Link>
+              <li key={item.to}>
+                <Link
+                  to={item.to}
+                  onClick={close}
+                  activeOptions={{ exact: item.to === "/" }}
+                  activeProps={{ className: "font-bold" }}
+                  className={cn("hover:underline", focusRing)}
+                >
+                  {item.label}
+                </Link>
+              </li>
             ))}
-            <a
-              href={mailto(CONTACT_EMAIL)}
-              className="mt-3 self-start rounded-full bg-white px-5 py-3 text-xs font-medium uppercase tracking-[0.2em] text-brand"
-            >
-              Contact
-            </a>
-          </div>
+            <li>
+              <a href={mailto(CONTACT_EMAIL)} className={cn("hover:underline", focusRing)}>
+                Contact us
+              </a>
+            </li>
+          </ul>
         </nav>
-      )}
+      </div>
     </header>
   );
 }
 
 export function SiteFooter() {
   return (
-    <footer className="bg-brand text-white">
-      <div className={cn(container, "grid gap-12 pb-16 pt-17 md:grid-cols-3")}>
-        <div>
-          <img
-            src={logo}
-            alt="Aerospace Employees Association"
-            width={259}
-            height={83}
-            className="h-10 w-auto"
-          />
-        </div>
-        <div>
-          <FooterHeading>Explore</FooterHeading>
-          <ul className="mt-4 space-y-3">
-            {navItems.slice(1).map((item) => (
-              <li key={item.to}>
-                <Link to={item.to} className="text-white/90 transition-colors hover:text-white">
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div>
-          <FooterHeading>Get in touch</FooterHeading>
-          <a
-            href={mailto(CONTACT_EMAIL)}
-            className="mt-4 inline-flex items-center gap-2.5 text-white/90 transition-colors hover:text-white"
-          >
-            <Mail className="size-4.5" aria-hidden />
-            {CONTACT_EMAIL}
-          </a>
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-white/70">
-            Thoughts, suggestions, or questions? We'd love to hear from you!
-          </p>
-        </div>
-      </div>
-      <div className="border-t border-white/15">
-        <p className={cn(container, "py-6 text-center text-sm text-white/60")}>
-          © {new Date().getFullYear()} Aerospace Employees Association
-        </p>
+    <footer className="bg-brand text-sm text-white">
+      <div
+        className={cn(
+          container,
+          "flex min-h-14 flex-wrap items-center justify-between gap-x-6 gap-y-1 py-3",
+        )}
+      >
+        <p>© {new Date().getFullYear()} Aerospace Employees Association</p>
+        <a
+          href={mailto(CONTACT_EMAIL)}
+          className="underline underline-offset-3 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >
+          {CONTACT_EMAIL}
+        </a>
       </div>
     </footer>
-  );
-}
-
-function FooterHeading({ children }: { children: ReactNode }) {
-  return (
-    <h2 className="text-xs font-medium uppercase tracking-[0.2em] text-white/60">{children}</h2>
   );
 }
 
@@ -155,7 +111,7 @@ export function Eyebrow({ children, className }: { children: ReactNode; classNam
   );
 }
 
-/** Eyebrow, large title and intro paragraph at the top of the Clubs, Documents and Photos pages. */
+/** Eyebrow, large title and intro paragraph at the top of the Documents and Photos pages. */
 export function PageIntro({
   eyebrow,
   title,
