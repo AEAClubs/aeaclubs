@@ -321,7 +321,8 @@ export const clubs: Club[] = [
     name: "Amateur Radio Club",
     site: "ATC",
     summary: "Ham radio events and club radio stations.",
-    about: "Coordinates ham radio events and looks after the club's radio stations and repeater.",
+    about:
+      "Coordinates ham radio events and looks after the club's radio stations and repeater. Regular meetings cover technical topics like antenna building, digital modes and portable operating, plus an annual holiday party.",
     officers: [
       ["President", "Kyle Logue"],
       ["Vice President", "Ed Holland"],
@@ -372,6 +373,14 @@ export const clubs: Club[] = [
     ],
   },
   {
+    name: "CD Club",
+    site: "ATC",
+    summary: "A members' CD lending library with over 1,700 titles.",
+    about:
+      "Runs a lending library of compact discs — over 1,700 titles — available to members a few at a time for a few weeks. Each year every member can pick at least one disc to add, so the collection spans many genres.",
+    officers: [],
+  },
+  {
     name: "Colorado Music and Dance Club",
     site: "Colorado Springs",
     summary: "Concerts, music events and dance lessons.",
@@ -414,13 +423,21 @@ export const clubs: Club[] = [
     site: "Colorado Springs",
     summary: "Amateur radio and STEM activities with students.",
     about:
-      "Amateur radio for hobby and social use, along with science and engineering activities with local students.",
+      "Amateur radio for hobby and social use, along with science and engineering activities with local students, including running special event stations at community science festivals.",
     officers: [
       ["President", "Sarah Ostapchuk"],
       ["Vice President", "Julie Damme"],
       ["Treasurer", "Chris Riley"],
       ["Secretary", "Ron Jackson"],
     ],
+  },
+  {
+    name: "Cruising and Sailing Club",
+    site: "ATC",
+    summary: "Sailing trips and cruises along the Southern California coast.",
+    about:
+      "Organizes a yearly calendar of sailing trips — land cruises, races, and cruises to local yacht clubs and harbors — for employees and retirees interested in boating, along with an annual holiday luncheon.",
+    officers: [],
   },
   {
     name: "Cycling Club",
@@ -445,6 +462,14 @@ export const clubs: Club[] = [
       ["Treasurer", "Kim Pham"],
       ["Director of Communications", "Paris Acosta"],
     ],
+  },
+  {
+    name: "Disc Golf Club",
+    site: "ATC",
+    summary: "Lends disc golf gear to members for a small annual fee.",
+    about:
+      "Lends out disc golf discs and accessories to paid members, typically for about a week at a time, with a quicker turnaround on new or popular items.",
+    officers: [],
   },
   {
     name: "Disney Club",
@@ -489,7 +514,7 @@ export const clubs: Club[] = [
     site: "ATC",
     summary: "Weekly lunch-hour board games and game loans.",
     about:
-      "Social board gaming, including a weekly lunch-hour get-together, and a collection of games members can borrow.",
+      "Social and tabletop gaming, including a weekly lunch-hour board game session and a monthly D&D night. Members can borrow from the club's library of games and have a say in what's purchased next.",
     officers: [
       ["President", "John Schilling"],
       ["Treasurer", "Cesar Rodriguez"],
@@ -523,6 +548,14 @@ export const clubs: Club[] = [
     ],
   },
   {
+    name: "Golf Club",
+    site: "ATC",
+    summary: "Monthly tournaments and a summer twilight league.",
+    about:
+      "Runs roughly monthly tournaments at courses around Southern California, including weekend trips, plus a summer twilight league and an annual President's Cup.",
+    officers: [],
+  },
+  {
     name: "Gun and Marksmanship",
     site: "ATC",
     summary: "Shooting sports events for members and families.",
@@ -545,6 +578,22 @@ export const clubs: Club[] = [
     ],
   },
   {
+    name: "Human Development Club",
+    site: "ATC",
+    summary: "A lending library and discussions on personal growth.",
+    about:
+      "Runs a lending library of lecture tapes and discussions on topics like philosophy, psychology, relationships, health, the arts and science, plus periodic workshops and smaller group discussions.",
+    officers: [],
+  },
+  {
+    name: "Investment Club",
+    site: "ATC",
+    summary: "Educational meetings and a library on investing and taxes.",
+    about:
+      "Provides educational information to help members plan their investments and financial affairs, covering stocks, bonds, mutual funds, real estate, financial planning and taxes. Dues fund an investment library of periodicals, books and software that members can borrow.",
+    officers: [],
+  },
+  {
     name: "LEGO Club",
     site: "Chantilly",
     summary: "Check out LEGO sets and build at home.",
@@ -555,6 +604,14 @@ export const clubs: Club[] = [
       ["Treasurer", "Jon Shields"],
       ["Secretary", "Phil Slingerland"],
     ],
+  },
+  {
+    name: "Linux Users Group",
+    site: "ATC",
+    summary: "Linux support, installation help and monthly talks.",
+    about:
+      "A forum for learning, support and use of the Linux operating system, offering installation discs and help with Linux issues. Meets about once a month with guest speakers on topics of interest.",
+    officers: [],
   },
   {
     name: "Outdoors Club",
@@ -579,7 +636,8 @@ export const clubs: Club[] = [
     name: "Scuba Club",
     site: "ATC",
     summary: "Scuba diving trips and related activities.",
-    about: "Organizes scuba diving trips and related activities.",
+    about:
+      "Gives members access to the underwater world through club dives, educational videos, magazines and other media — some members hunt, some photograph, some just enjoy sightseeing.",
     officers: [
       ["President", "Eric Frasco"],
       ["Vice President", "Bernard Jefferson"],
@@ -619,10 +677,29 @@ export const clubs: Club[] = [
     site: "ATC",
     summary: "Singles, doubles and a company-wide tournament.",
     about:
-      "Singles and doubles on campus, an annual company-wide tournament, training and club equipment.",
+      "Singles and doubles on campus, an annual company-wide tournament, training and club equipment, plus a lending library of instructional videos and books.",
     officers: [
       ["President", "Christopher Sagrillo"],
       ["Treasurer", "Filip Rysanek"],
+    ],
+  },
+  {
+    name: "Tai Chi Club",
+    site: "ATC",
+    summary: "Yang, Wu and Chen style Tai Chi Chuan, plus Qigong.",
+    about:
+      "Practices Yang style T'ai Chi Ch'uan and related Qigong forms, with members and friends also studying Wu style, Chen style and other internal martial arts. Classes have run in multi-week sessions with outside instructors.",
+    officers: [],
+  },
+  {
+    name: "Tennis Club",
+    site: "ATC",
+    summary: "Group workouts, individual lessons and court listings.",
+    about:
+      "Organizes group workouts at courts around the South Bay and offers individual lessons for members looking to improve their game. Open to Aerospace and SMC employees and their families for a small annual fee.",
+    officers: [
+      ["President", "Michael Munn"],
+      ["Treasurer", "Jason Cardema"],
     ],
   },
   {
@@ -647,6 +724,19 @@ export const clubs: Club[] = [
       ["President", "Brian Gore"],
       ["Treasurer", "Robert Davis"],
       ["Secretary", "David Norwood"],
+    ],
+  },
+  {
+    name: "Walking Club",
+    site: "ATC",
+    summary: "Group walks during breaks to stay active and meet coworkers.",
+    about:
+      "Organizes group walks during work hours, lunch breaks and after work so employees can stay active together. The club promotes safe walking routes and gradual, consistent exercise.",
+    officers: [
+      ["President", "Jane Ryan"],
+      ["Vice President", "Amelia Thomas"],
+      ["Treasurer", "Virginia Bixler"],
+      ["Secretary", "Sandra Suzuki"],
     ],
   },
 ];

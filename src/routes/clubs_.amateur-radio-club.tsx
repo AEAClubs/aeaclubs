@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, Mail, Radio, RadioTower, Satellite, Settings2 } from "lucide-react";
+import photoAmateurRadio1 from "@/assets/photo-amateur-radio-1.jpg";
 import { container } from "@/components/SiteChrome";
 import { CONTACT_EMAIL, mailto } from "@/data/aea";
 import { cn } from "@/lib/utils";
@@ -84,8 +85,8 @@ function AmateurRadioClubPage() {
           ))}
         </div>
 
-        <div className="mt-14 grid gap-10 rounded-3xl bg-white p-9 md:grid-cols-[1.3fr_1fr]">
-          <div>
+        <div className="mt-14 grid gap-10 overflow-hidden rounded-3xl bg-white md:grid-cols-[1fr_1fr]">
+          <div className="flex flex-col justify-center p-9">
             <h2 className="text-2xl font-bold tracking-tight text-ink">What to expect</h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
               Meetings start with a round of check-ins over the club repeater, then move into
@@ -94,32 +95,40 @@ function AmateurRadioClubPage() {
               want to try before they buy.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              A handful of us also volunteer for event communications on campus, so the skills you
-              pick up here come in handy outside the clubhouse too.
+              Monthly presentations cover topics like Winlink, antenna projects and digital modes,
+              and the club wraps up the year with a holiday party. A handful of us also volunteer
+              for event communications on campus, so the skills you pick up here come in handy
+              outside the clubhouse too.
             </p>
+            <div className="mt-8 rounded-2xl bg-[#0b2e23] p-7 text-white">
+              <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-300">
+                Meets
+              </h3>
+              <p className="mt-2 text-lg font-semibold">Mondays, 6:00 PM</p>
+              <p className="text-white/70">Building 140 Workshop</p>
+              <h3 className="mt-6 text-xs font-medium uppercase tracking-[0.2em] text-emerald-300">
+                Contact
+              </h3>
+              <p className="mt-2 text-lg font-semibold">{CONTACT}</p>
+              <a
+                href={mailto(
+                  CONTACT_EMAIL,
+                  "Interested in Amateur Radio Club",
+                  `Hi ${CONTACT},\n\nI'd like to learn more about Amateur Radio Club.\n`,
+                )}
+                className="mt-6 inline-flex items-center gap-2.5 rounded-full bg-emerald-300 px-5 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#0b2e23] transition-colors hover:bg-emerald-200"
+              >
+                <Mail className="size-4" aria-hidden />
+                Connect
+              </a>
+            </div>
           </div>
-          <div className="rounded-2xl bg-[#0b2e23] p-7 text-white">
-            <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-emerald-300">
-              Meets
-            </h3>
-            <p className="mt-2 text-lg font-semibold">Mondays, 6:00 PM</p>
-            <p className="text-white/70">Building 140 Workshop</p>
-            <h3 className="mt-6 text-xs font-medium uppercase tracking-[0.2em] text-emerald-300">
-              Contact
-            </h3>
-            <p className="mt-2 text-lg font-semibold">{CONTACT}</p>
-            <a
-              href={mailto(
-                CONTACT_EMAIL,
-                "Interested in Amateur Radio Club",
-                `Hi ${CONTACT},\n\nI'd like to learn more about Amateur Radio Club.\n`,
-              )}
-              className="mt-6 inline-flex items-center gap-2.5 rounded-full bg-emerald-300 px-5 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#0b2e23] transition-colors hover:bg-emerald-200"
-            >
-              <Mail className="size-4" aria-hidden />
-              Connect
-            </a>
-          </div>
+          <img
+            src={photoAmateurRadio1}
+            alt=""
+            loading="lazy"
+            className="h-full w-full object-cover"
+          />
         </div>
       </section>
     </main>
