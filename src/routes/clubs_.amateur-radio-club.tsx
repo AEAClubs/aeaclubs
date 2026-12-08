@@ -60,9 +60,9 @@ function AmateurRadioClubPage() {
                 Amateur Radio Club
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-                We build antennas, chase distant signals, and help each other earn a license.
-                You don't need any gear or experience to show up — just curiosity about what's on
-                the air.
+                We build antennas, chase distant signals, and help each other earn a license. You
+                don't need any gear or experience to show up — just curiosity about what's on the
+                air.
               </p>
             </div>
             <RadioTower className="size-20 shrink-0 text-emerald-300/80 md:size-24" aria-hidden />
@@ -89,13 +89,13 @@ function AmateurRadioClubPage() {
             <h2 className="text-2xl font-bold tracking-tight text-ink">What to expect</h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
               Meetings start with a round of check-ins over the club repeater, then move into
-              whatever's on the bench that week — a kit build, a propagation talk, or exam prep
-              for anyone studying toward a license. Loaner handhelds are available for new
-              members who want to try before they buy.
+              whatever's on the bench that week — a kit build, a propagation talk, or exam prep for
+              anyone studying toward a license. Loaner handhelds are available for new members who
+              want to try before they buy.
             </p>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              A handful of us also volunteer for event communications on campus, so the skills
-              you pick up here come in handy outside the clubhouse too.
+              A handful of us also volunteer for event communications on campus, so the skills you
+              pick up here come in handy outside the clubhouse too.
             </p>
           </div>
           <div className="rounded-2xl bg-[#0b2e23] p-7 text-white">

@@ -65,8 +65,8 @@ function DiyClubPage() {
           </p>
           <h1 className="mt-4 text-5xl font-bold tracking-tight md:text-6xl">DIY Club</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-            Woodworking, electronics, 3D printing — the workshop is open and the tool wall is
-            yours to borrow. Bring a half-finished project or start one from scratch.
+            Woodworking, electronics, 3D printing — the workshop is open and the tool wall is yours
+            to borrow. Bring a half-finished project or start one from scratch.
           </p>
         </div>
       </section>
@@ -86,10 +86,10 @@ function DiyClubPage() {
           <div className="order-2 flex flex-col justify-center p-9 md:order-1">
             <h2 className="text-2xl font-bold tracking-tight text-ink">What to expect</h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              Doors open at 5:30 and the workshop stays loud until the last project's cleaned
-              up. New members get a quick safety walkthrough on the tools they want to use, then
-              they're set loose. No project is too small — we've helped fix a wobbly chair and
-              build a trivia buzzer system in the same week.
+              Doors open at 5:30 and the workshop stays loud until the last project's cleaned up.
+              New members get a quick safety walkthrough on the tools they want to use, then they're
+              set loose. No project is too small — we've helped fix a wobbly chair and build a
+              trivia buzzer system in the same week.
             </p>
             <div className="mt-8 rounded-2xl bg-amber-50 p-6">
               <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-amber-700">

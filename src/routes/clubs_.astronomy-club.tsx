@@ -66,8 +66,8 @@ function AstronomyClubPage() {
           </p>
           <h1 className="mt-4 text-5xl font-bold tracking-tight md:text-6xl">Astronomy Club</h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-            Telescopes, binoculars, and a shared love of looking up. We meet when the sky is
-            darkest and lend out the gear in between.
+            Telescopes, binoculars, and a shared love of looking up. We meet when the sky is darkest
+            and lend out the gear in between.
           </p>
         </div>
       </section>
@@ -75,7 +75,10 @@ function AstronomyClubPage() {
       <section className={cn(container, "pt-14")}>
         <div className="grid gap-6 md:grid-cols-3">
           {highlights.map(({ icon: Icon, title, body }) => (
-            <div key={title} className="rounded-2xl border border-indigo-900/10 bg-indigo-50/60 p-7">
+            <div
+              key={title}
+              className="rounded-2xl border border-indigo-900/10 bg-indigo-50/60 p-7"
+            >
               <Icon className="size-7 text-indigo-700" aria-hidden />
               <h2 className="mt-4 text-lg font-semibold tracking-tight text-ink">{title}</h2>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">{body}</p>
@@ -84,19 +87,14 @@ function AstronomyClubPage() {
         </div>
 
         <div className="mt-14 grid gap-10 overflow-hidden rounded-3xl bg-white md:grid-cols-2">
-          <img
-            src={photoStargaze}
-            alt=""
-            loading="lazy"
-            className="h-full w-full object-cover"
-          />
+          <img src={photoStargaze} alt="" loading="lazy" className="h-full w-full object-cover" />
           <div className="flex flex-col justify-center p-9">
             <h2 className="text-2xl font-bold tracking-tight text-ink">What to expect</h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
-              First Friday of the month, weather permitting, we set up on the Observation Deck
-              with whatever's in the gear closet. Beginners are paired with someone who can show
-              you how to find your first target, and the group chat stays busy between meetings
-              with "look up tonight" tips.
+              First Friday of the month, weather permitting, we set up on the Observation Deck with
+              whatever's in the gear closet. Beginners are paired with someone who can show you how
+              to find your first target, and the group chat stays busy between meetings with "look
+              up tonight" tips.
             </p>
             <div className="mt-8 rounded-2xl bg-indigo-50 p-6">
               <h3 className="text-xs font-medium uppercase tracking-[0.2em] text-indigo-700">
