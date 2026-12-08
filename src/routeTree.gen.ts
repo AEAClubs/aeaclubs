@@ -13,6 +13,9 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ClubsRouteImport } from './routes/clubs'
 import { Route as DocumentsRouteImport } from './routes/documents'
 import { Route as PhotosRouteImport } from './routes/photos'
+import { Route as ClubsAmateurRadioClubRouteImport } from './routes/clubs_.amateur-radio-club'
+import { Route as ClubsAstronomyClubRouteImport } from './routes/clubs_.astronomy-club'
+import { Route as ClubsDiyClubRouteImport } from './routes/clubs_.diy-club'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +37,39 @@ const PhotosRoute = PhotosRouteImport.update({
   path: '/photos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ClubsAmateurRadioClubRoute = ClubsAmateurRadioClubRouteImport.update({
+  id: '/clubs_/amateur-radio-club',
+  path: '/clubs/amateur-radio-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsAstronomyClubRoute = ClubsAstronomyClubRouteImport.update({
+  id: '/clubs_/astronomy-club',
+  path: '/clubs/astronomy-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsDiyClubRoute = ClubsDiyClubRouteImport.update({
+  id: '/clubs_/diy-club',
+  path: '/clubs/diy-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs/diy-club': typeof ClubsDiyClubRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs/diy-club': typeof ClubsDiyClubRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +77,38 @@ export interface FileRoutesById {
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs_/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs_/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs_/diy-club': typeof ClubsDiyClubRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/clubs' | '/documents' | '/photos'
+  fullPaths:
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs/amateur-radio-club'
+    | '/clubs/astronomy-club'
+    | '/clubs/diy-club'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/clubs' | '/documents' | '/photos'
-  id: '__root__' | '/' | '/clubs' | '/documents' | '/photos'
+  to:
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs/amateur-radio-club'
+    | '/clubs/astronomy-club'
+    | '/clubs/diy-club'
+  id:
+    | '__root__'
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs_/amateur-radio-club'
+    | '/clubs_/astronomy-club'
+    | '/clubs_/diy-club'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +116,9 @@ export interface RootRouteChildren {
   ClubsRoute: typeof ClubsRoute
   DocumentsRoute: typeof DocumentsRoute
   PhotosRoute: typeof PhotosRoute
+  ClubsAmateurRadioClubRoute: typeof ClubsAmateurRadioClubRoute
+  ClubsAstronomyClubRoute: typeof ClubsAstronomyClubRoute
+  ClubsDiyClubRoute: typeof ClubsDiyClubRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +151,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PhotosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clubs_/amateur-radio-club': {
+      id: '/clubs_/amateur-radio-club'
+      path: '/clubs/amateur-radio-club'
+      fullPath: '/clubs/amateur-radio-club'
+      preLoaderRoute: typeof ClubsAmateurRadioClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/astronomy-club': {
+      id: '/clubs_/astronomy-club'
+      path: '/clubs/astronomy-club'
+      fullPath: '/clubs/astronomy-club'
+      preLoaderRoute: typeof ClubsAstronomyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/diy-club': {
+      id: '/clubs_/diy-club'
+      path: '/clubs/diy-club'
+      fullPath: '/clubs/diy-club'
+      preLoaderRoute: typeof ClubsDiyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +180,9 @@ const rootRouteChildren: RootRouteChildren = {
   ClubsRoute: ClubsRoute,
   DocumentsRoute: DocumentsRoute,
   PhotosRoute: PhotosRoute,
+  ClubsAmateurRadioClubRoute: ClubsAmateurRadioClubRoute,
+  ClubsAstronomyClubRoute: ClubsAstronomyClubRoute,
+  ClubsDiyClubRoute: ClubsDiyClubRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

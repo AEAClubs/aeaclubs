@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Clock, Mail, User } from "lucide-react";
+import { ArrowRight, Clock, Mail, User } from "lucide-react";
 import { useState } from "react";
 import { PageIntro, container } from "@/components/SiteChrome";
 import { CONTACT_EMAIL, clubCategories, clubs, mailto, type ClubCategory } from "@/data/aea";
@@ -88,7 +88,7 @@ function ClubsPage() {
                   {club.contact}
                 </li>
               </ul>
-              <div className="mt-auto pt-7">
+              <div className="mt-auto flex flex-wrap items-center gap-3 pt-7">
                 <a
                   href={mailto(
                     club.email ?? CONTACT_EMAIL,
@@ -100,6 +100,15 @@ function ClubsPage() {
                   <Mail className="size-4" aria-hidden />
                   Connect
                 </a>
+                {club.slug && (
+                  <a
+                    href={`/clubs/${club.slug}`}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-brand transition-colors hover:text-brand-dark"
+                  >
+                    Club page
+                    <ArrowRight className="size-3.5" aria-hidden />
+                  </a>
+                )}
               </div>
             </div>
           </li>

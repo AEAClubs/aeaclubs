@@ -195,6 +195,8 @@ export type Club = {
   contact: string;
   email?: string;
   image?: string;
+  /** Present only for clubs with their own page at /clubs/<slug>. */
+  slug?: string;
 };
 
 export const clubs: Club[] = [
@@ -205,6 +207,25 @@ export const clubs: Club[] = [
     schedule: "Tuesdays & Thursdays, 11:45 AM — Fitness center",
     contact: "Sarah Mitchell",
     image: photoRunners,
+  },
+  {
+    name: "Amateur Radio Club",
+    category: "Technical",
+    description:
+      "License study groups, repeater nets, and antenna builds. No license required to start.",
+    schedule: "Mondays, 6:00 PM — Building 140 Workshop",
+    contact: "Derek Alvarez",
+    slug: "amateur-radio-club",
+  },
+  {
+    name: "Astronomy Club",
+    category: "Technical",
+    description:
+      "A lending library of telescopes and binoculars, astrophotography workshops, and dark-sky trips.",
+    schedule: "First Friday, 8:00 PM — Observation Deck",
+    contact: "Owen Castillo",
+    image: photoStargaze,
+    slug: "astronomy-club",
   },
   {
     name: "Astronomy Society",
@@ -250,6 +271,16 @@ export const clubs: Club[] = [
     description: "Road and gravel rides, plus a bike-to-work mentoring program.",
     schedule: "Saturdays, 7:00 AM — Main gate",
     contact: "Kevin Park",
+  },
+  {
+    name: "DIY Club",
+    category: "Technical",
+    description:
+      "Woodworking, electronics, and 3D printing. Bring a project or borrow the tool wall.",
+    schedule: "Wednesdays, 5:30 PM — Building 140 Workshop",
+    contact: "Renee Cho",
+    image: photoProject,
+    slug: "diy-club",
   },
   {
     name: "Hiking & Outdoors",
