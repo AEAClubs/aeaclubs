@@ -13,6 +13,42 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ClubsRouteImport } from './routes/clubs'
 import { Route as DocumentsRouteImport } from './routes/documents'
 import { Route as PhotosRouteImport } from './routes/photos'
+import { Route as ClubsAeroFcSoccerClubRouteImport } from './routes/clubs_.aero-fc-soccer-club'
+import { Route as ClubsAerospaceCareerDevelopmentClubRouteImport } from './routes/clubs_.aerospace-career-development-club'
+import { Route as ClubsAerospaceHolidayGiftDriveRouteImport } from './routes/clubs_.aerospace-holiday-gift-drive'
+import { Route as ClubsAerospaceMusiciansNetworkRouteImport } from './routes/clubs_.aerospace-musicians-network'
+import { Route as ClubsAerospacePlayersRouteImport } from './routes/clubs_.aerospace-players'
+import { Route as ClubsAerospaceRetireesClubRouteImport } from './routes/clubs_.aerospace-retirees-club'
+import { Route as ClubsAerospaceSoftballClubEastRouteImport } from './routes/clubs_.aerospace-softball-club-east'
+import { Route as ClubsAerospaceSwapMeetRouteImport } from './routes/clubs_.aerospace-swap-meet'
+import { Route as ClubsAerovisionToastmastersRouteImport } from './routes/clubs_.aerovision-toastmasters'
+import { Route as ClubsAmateurRadioClubRouteImport } from './routes/clubs_.amateur-radio-club'
+import { Route as ClubsAstronomyClubRouteImport } from './routes/clubs_.astronomy-club'
+import { Route as ClubsBasketballRouteImport } from './routes/clubs_.basketball'
+import { Route as ClubsBookClubRouteImport } from './routes/clubs_.book-club'
+import { Route as ClubsColoradoMusicAndDanceClubRouteImport } from './routes/clubs_.colorado-music-and-dance-club'
+import { Route as ClubsCosBoardGameClubRouteImport } from './routes/clubs_.cos-board-game-club'
+import { Route as ClubsCosOutdoorsClubRouteImport } from './routes/clubs_.cos-outdoors-club'
+import { Route as ClubsCosRadioClubRouteImport } from './routes/clubs_.cos-radio-club'
+import { Route as ClubsCyclingClubRouteImport } from './routes/clubs_.cycling-club'
+import { Route as ClubsDanceClubRouteImport } from './routes/clubs_.dance-club'
+import { Route as ClubsDisneyClubRouteImport } from './routes/clubs_.disney-club'
+import { Route as ClubsDiyClubRouteImport } from './routes/clubs_.diy-club'
+import { Route as ClubsEastCoastBoardGameClubRouteImport } from './routes/clubs_.east-coast-board-game-club'
+import { Route as ClubsGamingClubRouteImport } from './routes/clubs_.gaming-club'
+import { Route as ClubsGardeningClubRouteImport } from './routes/clubs_.gardening-club'
+import { Route as ClubsGenealogyClubRouteImport } from './routes/clubs_.genealogy-club'
+import { Route as ClubsGunAndMarksmanshipRouteImport } from './routes/clubs_.gun-and-marksmanship'
+import { Route as ClubsHockeyClubRouteImport } from './routes/clubs_.hockey-club'
+import { Route as ClubsLegoClubRouteImport } from './routes/clubs_.lego-club'
+import { Route as ClubsOutdoorsClubRouteImport } from './routes/clubs_.outdoors-club'
+import { Route as ClubsRaftingAndKayakingClubRiverDogsRouteImport } from './routes/clubs_.rafting-and-kayaking-club-river-dogs'
+import { Route as ClubsScubaClubRouteImport } from './routes/clubs_.scuba-club'
+import { Route as ClubsSkiAndBoardClubRouteImport } from './routes/clubs_.ski-and-board-club'
+import { Route as ClubsSoftballEastRouteImport } from './routes/clubs_.softball-east'
+import { Route as ClubsTableTennisClubRouteImport } from './routes/clubs_.table-tennis-club'
+import { Route as ClubsToastmastersClub401RouteImport } from './routes/clubs_.toastmasters-club-401'
+import { Route as ClubsTrackClubRouteImport } from './routes/clubs_.track-club'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +70,280 @@ const PhotosRoute = PhotosRouteImport.update({
   path: '/photos',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ClubsAeroFcSoccerClubRoute = ClubsAeroFcSoccerClubRouteImport.update({
+  id: '/clubs_/aero-fc-soccer-club',
+  path: '/clubs/aero-fc-soccer-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsAerospaceCareerDevelopmentClubRoute =
+  ClubsAerospaceCareerDevelopmentClubRouteImport.update({
+    id: '/clubs_/aerospace-career-development-club',
+    path: '/clubs/aerospace-career-development-club',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAerospaceHolidayGiftDriveRoute =
+  ClubsAerospaceHolidayGiftDriveRouteImport.update({
+    id: '/clubs_/aerospace-holiday-gift-drive',
+    path: '/clubs/aerospace-holiday-gift-drive',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAerospaceMusiciansNetworkRoute =
+  ClubsAerospaceMusiciansNetworkRouteImport.update({
+    id: '/clubs_/aerospace-musicians-network',
+    path: '/clubs/aerospace-musicians-network',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAerospacePlayersRoute = ClubsAerospacePlayersRouteImport.update({
+  id: '/clubs_/aerospace-players',
+  path: '/clubs/aerospace-players',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsAerospaceRetireesClubRoute =
+  ClubsAerospaceRetireesClubRouteImport.update({
+    id: '/clubs_/aerospace-retirees-club',
+    path: '/clubs/aerospace-retirees-club',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAerospaceSoftballClubEastRoute =
+  ClubsAerospaceSoftballClubEastRouteImport.update({
+    id: '/clubs_/aerospace-softball-club-east',
+    path: '/clubs/aerospace-softball-club-east',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAerospaceSwapMeetRoute = ClubsAerospaceSwapMeetRouteImport.update({
+  id: '/clubs_/aerospace-swap-meet',
+  path: '/clubs/aerospace-swap-meet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsAerovisionToastmastersRoute =
+  ClubsAerovisionToastmastersRouteImport.update({
+    id: '/clubs_/aerovision-toastmasters',
+    path: '/clubs/aerovision-toastmasters',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsAmateurRadioClubRoute = ClubsAmateurRadioClubRouteImport.update({
+  id: '/clubs_/amateur-radio-club',
+  path: '/clubs/amateur-radio-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsAstronomyClubRoute = ClubsAstronomyClubRouteImport.update({
+  id: '/clubs_/astronomy-club',
+  path: '/clubs/astronomy-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsBasketballRoute = ClubsBasketballRouteImport.update({
+  id: '/clubs_/basketball',
+  path: '/clubs/basketball',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsBookClubRoute = ClubsBookClubRouteImport.update({
+  id: '/clubs_/book-club',
+  path: '/clubs/book-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsColoradoMusicAndDanceClubRoute =
+  ClubsColoradoMusicAndDanceClubRouteImport.update({
+    id: '/clubs_/colorado-music-and-dance-club',
+    path: '/clubs/colorado-music-and-dance-club',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsCosBoardGameClubRoute = ClubsCosBoardGameClubRouteImport.update({
+  id: '/clubs_/cos-board-game-club',
+  path: '/clubs/cos-board-game-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsCosOutdoorsClubRoute = ClubsCosOutdoorsClubRouteImport.update({
+  id: '/clubs_/cos-outdoors-club',
+  path: '/clubs/cos-outdoors-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsCosRadioClubRoute = ClubsCosRadioClubRouteImport.update({
+  id: '/clubs_/cos-radio-club',
+  path: '/clubs/cos-radio-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsCyclingClubRoute = ClubsCyclingClubRouteImport.update({
+  id: '/clubs_/cycling-club',
+  path: '/clubs/cycling-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsDanceClubRoute = ClubsDanceClubRouteImport.update({
+  id: '/clubs_/dance-club',
+  path: '/clubs/dance-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsDisneyClubRoute = ClubsDisneyClubRouteImport.update({
+  id: '/clubs_/disney-club',
+  path: '/clubs/disney-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsDiyClubRoute = ClubsDiyClubRouteImport.update({
+  id: '/clubs_/diy-club',
+  path: '/clubs/diy-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsEastCoastBoardGameClubRoute =
+  ClubsEastCoastBoardGameClubRouteImport.update({
+    id: '/clubs_/east-coast-board-game-club',
+    path: '/clubs/east-coast-board-game-club',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsGamingClubRoute = ClubsGamingClubRouteImport.update({
+  id: '/clubs_/gaming-club',
+  path: '/clubs/gaming-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsGardeningClubRoute = ClubsGardeningClubRouteImport.update({
+  id: '/clubs_/gardening-club',
+  path: '/clubs/gardening-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsGenealogyClubRoute = ClubsGenealogyClubRouteImport.update({
+  id: '/clubs_/genealogy-club',
+  path: '/clubs/genealogy-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsGunAndMarksmanshipRoute = ClubsGunAndMarksmanshipRouteImport.update({
+  id: '/clubs_/gun-and-marksmanship',
+  path: '/clubs/gun-and-marksmanship',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsHockeyClubRoute = ClubsHockeyClubRouteImport.update({
+  id: '/clubs_/hockey-club',
+  path: '/clubs/hockey-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsLegoClubRoute = ClubsLegoClubRouteImport.update({
+  id: '/clubs_/lego-club',
+  path: '/clubs/lego-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsOutdoorsClubRoute = ClubsOutdoorsClubRouteImport.update({
+  id: '/clubs_/outdoors-club',
+  path: '/clubs/outdoors-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsRaftingAndKayakingClubRiverDogsRoute =
+  ClubsRaftingAndKayakingClubRiverDogsRouteImport.update({
+    id: '/clubs_/rafting-and-kayaking-club-river-dogs',
+    path: '/clubs/rafting-and-kayaking-club-river-dogs',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsScubaClubRoute = ClubsScubaClubRouteImport.update({
+  id: '/clubs_/scuba-club',
+  path: '/clubs/scuba-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsSkiAndBoardClubRoute = ClubsSkiAndBoardClubRouteImport.update({
+  id: '/clubs_/ski-and-board-club',
+  path: '/clubs/ski-and-board-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsSoftballEastRoute = ClubsSoftballEastRouteImport.update({
+  id: '/clubs_/softball-east',
+  path: '/clubs/softball-east',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsTableTennisClubRoute = ClubsTableTennisClubRouteImport.update({
+  id: '/clubs_/table-tennis-club',
+  path: '/clubs/table-tennis-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClubsToastmastersClub401Route =
+  ClubsToastmastersClub401RouteImport.update({
+    id: '/clubs_/toastmasters-club-401',
+    path: '/clubs/toastmasters-club-401',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ClubsTrackClubRoute = ClubsTrackClubRouteImport.update({
+  id: '/clubs_/track-club',
+  path: '/clubs/track-club',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs/aero-fc-soccer-club': typeof ClubsAeroFcSoccerClubRoute
+  '/clubs/aerospace-career-development-club': typeof ClubsAerospaceCareerDevelopmentClubRoute
+  '/clubs/aerospace-holiday-gift-drive': typeof ClubsAerospaceHolidayGiftDriveRoute
+  '/clubs/aerospace-musicians-network': typeof ClubsAerospaceMusiciansNetworkRoute
+  '/clubs/aerospace-players': typeof ClubsAerospacePlayersRoute
+  '/clubs/aerospace-retirees-club': typeof ClubsAerospaceRetireesClubRoute
+  '/clubs/aerospace-softball-club-east': typeof ClubsAerospaceSoftballClubEastRoute
+  '/clubs/aerospace-swap-meet': typeof ClubsAerospaceSwapMeetRoute
+  '/clubs/aerovision-toastmasters': typeof ClubsAerovisionToastmastersRoute
+  '/clubs/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs/basketball': typeof ClubsBasketballRoute
+  '/clubs/book-club': typeof ClubsBookClubRoute
+  '/clubs/colorado-music-and-dance-club': typeof ClubsColoradoMusicAndDanceClubRoute
+  '/clubs/cos-board-game-club': typeof ClubsCosBoardGameClubRoute
+  '/clubs/cos-outdoors-club': typeof ClubsCosOutdoorsClubRoute
+  '/clubs/cos-radio-club': typeof ClubsCosRadioClubRoute
+  '/clubs/cycling-club': typeof ClubsCyclingClubRoute
+  '/clubs/dance-club': typeof ClubsDanceClubRoute
+  '/clubs/disney-club': typeof ClubsDisneyClubRoute
+  '/clubs/diy-club': typeof ClubsDiyClubRoute
+  '/clubs/east-coast-board-game-club': typeof ClubsEastCoastBoardGameClubRoute
+  '/clubs/gaming-club': typeof ClubsGamingClubRoute
+  '/clubs/gardening-club': typeof ClubsGardeningClubRoute
+  '/clubs/genealogy-club': typeof ClubsGenealogyClubRoute
+  '/clubs/gun-and-marksmanship': typeof ClubsGunAndMarksmanshipRoute
+  '/clubs/hockey-club': typeof ClubsHockeyClubRoute
+  '/clubs/lego-club': typeof ClubsLegoClubRoute
+  '/clubs/outdoors-club': typeof ClubsOutdoorsClubRoute
+  '/clubs/rafting-and-kayaking-club-river-dogs': typeof ClubsRaftingAndKayakingClubRiverDogsRoute
+  '/clubs/scuba-club': typeof ClubsScubaClubRoute
+  '/clubs/ski-and-board-club': typeof ClubsSkiAndBoardClubRoute
+  '/clubs/softball-east': typeof ClubsSoftballEastRoute
+  '/clubs/table-tennis-club': typeof ClubsTableTennisClubRoute
+  '/clubs/toastmasters-club-401': typeof ClubsToastmastersClub401Route
+  '/clubs/track-club': typeof ClubsTrackClubRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs/aero-fc-soccer-club': typeof ClubsAeroFcSoccerClubRoute
+  '/clubs/aerospace-career-development-club': typeof ClubsAerospaceCareerDevelopmentClubRoute
+  '/clubs/aerospace-holiday-gift-drive': typeof ClubsAerospaceHolidayGiftDriveRoute
+  '/clubs/aerospace-musicians-network': typeof ClubsAerospaceMusiciansNetworkRoute
+  '/clubs/aerospace-players': typeof ClubsAerospacePlayersRoute
+  '/clubs/aerospace-retirees-club': typeof ClubsAerospaceRetireesClubRoute
+  '/clubs/aerospace-softball-club-east': typeof ClubsAerospaceSoftballClubEastRoute
+  '/clubs/aerospace-swap-meet': typeof ClubsAerospaceSwapMeetRoute
+  '/clubs/aerovision-toastmasters': typeof ClubsAerovisionToastmastersRoute
+  '/clubs/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs/basketball': typeof ClubsBasketballRoute
+  '/clubs/book-club': typeof ClubsBookClubRoute
+  '/clubs/colorado-music-and-dance-club': typeof ClubsColoradoMusicAndDanceClubRoute
+  '/clubs/cos-board-game-club': typeof ClubsCosBoardGameClubRoute
+  '/clubs/cos-outdoors-club': typeof ClubsCosOutdoorsClubRoute
+  '/clubs/cos-radio-club': typeof ClubsCosRadioClubRoute
+  '/clubs/cycling-club': typeof ClubsCyclingClubRoute
+  '/clubs/dance-club': typeof ClubsDanceClubRoute
+  '/clubs/disney-club': typeof ClubsDisneyClubRoute
+  '/clubs/diy-club': typeof ClubsDiyClubRoute
+  '/clubs/east-coast-board-game-club': typeof ClubsEastCoastBoardGameClubRoute
+  '/clubs/gaming-club': typeof ClubsGamingClubRoute
+  '/clubs/gardening-club': typeof ClubsGardeningClubRoute
+  '/clubs/genealogy-club': typeof ClubsGenealogyClubRoute
+  '/clubs/gun-and-marksmanship': typeof ClubsGunAndMarksmanshipRoute
+  '/clubs/hockey-club': typeof ClubsHockeyClubRoute
+  '/clubs/lego-club': typeof ClubsLegoClubRoute
+  '/clubs/outdoors-club': typeof ClubsOutdoorsClubRoute
+  '/clubs/rafting-and-kayaking-club-river-dogs': typeof ClubsRaftingAndKayakingClubRiverDogsRoute
+  '/clubs/scuba-club': typeof ClubsScubaClubRoute
+  '/clubs/ski-and-board-club': typeof ClubsSkiAndBoardClubRoute
+  '/clubs/softball-east': typeof ClubsSoftballEastRoute
+  '/clubs/table-tennis-club': typeof ClubsTableTennisClubRoute
+  '/clubs/toastmasters-club-401': typeof ClubsToastmastersClub401Route
+  '/clubs/track-club': typeof ClubsTrackClubRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +351,170 @@ export interface FileRoutesById {
   '/clubs': typeof ClubsRoute
   '/documents': typeof DocumentsRoute
   '/photos': typeof PhotosRoute
+  '/clubs_/aero-fc-soccer-club': typeof ClubsAeroFcSoccerClubRoute
+  '/clubs_/aerospace-career-development-club': typeof ClubsAerospaceCareerDevelopmentClubRoute
+  '/clubs_/aerospace-holiday-gift-drive': typeof ClubsAerospaceHolidayGiftDriveRoute
+  '/clubs_/aerospace-musicians-network': typeof ClubsAerospaceMusiciansNetworkRoute
+  '/clubs_/aerospace-players': typeof ClubsAerospacePlayersRoute
+  '/clubs_/aerospace-retirees-club': typeof ClubsAerospaceRetireesClubRoute
+  '/clubs_/aerospace-softball-club-east': typeof ClubsAerospaceSoftballClubEastRoute
+  '/clubs_/aerospace-swap-meet': typeof ClubsAerospaceSwapMeetRoute
+  '/clubs_/aerovision-toastmasters': typeof ClubsAerovisionToastmastersRoute
+  '/clubs_/amateur-radio-club': typeof ClubsAmateurRadioClubRoute
+  '/clubs_/astronomy-club': typeof ClubsAstronomyClubRoute
+  '/clubs_/basketball': typeof ClubsBasketballRoute
+  '/clubs_/book-club': typeof ClubsBookClubRoute
+  '/clubs_/colorado-music-and-dance-club': typeof ClubsColoradoMusicAndDanceClubRoute
+  '/clubs_/cos-board-game-club': typeof ClubsCosBoardGameClubRoute
+  '/clubs_/cos-outdoors-club': typeof ClubsCosOutdoorsClubRoute
+  '/clubs_/cos-radio-club': typeof ClubsCosRadioClubRoute
+  '/clubs_/cycling-club': typeof ClubsCyclingClubRoute
+  '/clubs_/dance-club': typeof ClubsDanceClubRoute
+  '/clubs_/disney-club': typeof ClubsDisneyClubRoute
+  '/clubs_/diy-club': typeof ClubsDiyClubRoute
+  '/clubs_/east-coast-board-game-club': typeof ClubsEastCoastBoardGameClubRoute
+  '/clubs_/gaming-club': typeof ClubsGamingClubRoute
+  '/clubs_/gardening-club': typeof ClubsGardeningClubRoute
+  '/clubs_/genealogy-club': typeof ClubsGenealogyClubRoute
+  '/clubs_/gun-and-marksmanship': typeof ClubsGunAndMarksmanshipRoute
+  '/clubs_/hockey-club': typeof ClubsHockeyClubRoute
+  '/clubs_/lego-club': typeof ClubsLegoClubRoute
+  '/clubs_/outdoors-club': typeof ClubsOutdoorsClubRoute
+  '/clubs_/rafting-and-kayaking-club-river-dogs': typeof ClubsRaftingAndKayakingClubRiverDogsRoute
+  '/clubs_/scuba-club': typeof ClubsScubaClubRoute
+  '/clubs_/ski-and-board-club': typeof ClubsSkiAndBoardClubRoute
+  '/clubs_/softball-east': typeof ClubsSoftballEastRoute
+  '/clubs_/table-tennis-club': typeof ClubsTableTennisClubRoute
+  '/clubs_/toastmasters-club-401': typeof ClubsToastmastersClub401Route
+  '/clubs_/track-club': typeof ClubsTrackClubRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/clubs' | '/documents' | '/photos'
+  fullPaths:
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs/aero-fc-soccer-club'
+    | '/clubs/aerospace-career-development-club'
+    | '/clubs/aerospace-holiday-gift-drive'
+    | '/clubs/aerospace-musicians-network'
+    | '/clubs/aerospace-players'
+    | '/clubs/aerospace-retirees-club'
+    | '/clubs/aerospace-softball-club-east'
+    | '/clubs/aerospace-swap-meet'
+    | '/clubs/aerovision-toastmasters'
+    | '/clubs/amateur-radio-club'
+    | '/clubs/astronomy-club'
+    | '/clubs/basketball'
+    | '/clubs/book-club'
+    | '/clubs/colorado-music-and-dance-club'
+    | '/clubs/cos-board-game-club'
+    | '/clubs/cos-outdoors-club'
+    | '/clubs/cos-radio-club'
+    | '/clubs/cycling-club'
+    | '/clubs/dance-club'
+    | '/clubs/disney-club'
+    | '/clubs/diy-club'
+    | '/clubs/east-coast-board-game-club'
+    | '/clubs/gaming-club'
+    | '/clubs/gardening-club'
+    | '/clubs/genealogy-club'
+    | '/clubs/gun-and-marksmanship'
+    | '/clubs/hockey-club'
+    | '/clubs/lego-club'
+    | '/clubs/outdoors-club'
+    | '/clubs/rafting-and-kayaking-club-river-dogs'
+    | '/clubs/scuba-club'
+    | '/clubs/ski-and-board-club'
+    | '/clubs/softball-east'
+    | '/clubs/table-tennis-club'
+    | '/clubs/toastmasters-club-401'
+    | '/clubs/track-club'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/clubs' | '/documents' | '/photos'
-  id: '__root__' | '/' | '/clubs' | '/documents' | '/photos'
+  to:
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs/aero-fc-soccer-club'
+    | '/clubs/aerospace-career-development-club'
+    | '/clubs/aerospace-holiday-gift-drive'
+    | '/clubs/aerospace-musicians-network'
+    | '/clubs/aerospace-players'
+    | '/clubs/aerospace-retirees-club'
+    | '/clubs/aerospace-softball-club-east'
+    | '/clubs/aerospace-swap-meet'
+    | '/clubs/aerovision-toastmasters'
+    | '/clubs/amateur-radio-club'
+    | '/clubs/astronomy-club'
+    | '/clubs/basketball'
+    | '/clubs/book-club'
+    | '/clubs/colorado-music-and-dance-club'
+    | '/clubs/cos-board-game-club'
+    | '/clubs/cos-outdoors-club'
+    | '/clubs/cos-radio-club'
+    | '/clubs/cycling-club'
+    | '/clubs/dance-club'
+    | '/clubs/disney-club'
+    | '/clubs/diy-club'
+    | '/clubs/east-coast-board-game-club'
+    | '/clubs/gaming-club'
+    | '/clubs/gardening-club'
+    | '/clubs/genealogy-club'
+    | '/clubs/gun-and-marksmanship'
+    | '/clubs/hockey-club'
+    | '/clubs/lego-club'
+    | '/clubs/outdoors-club'
+    | '/clubs/rafting-and-kayaking-club-river-dogs'
+    | '/clubs/scuba-club'
+    | '/clubs/ski-and-board-club'
+    | '/clubs/softball-east'
+    | '/clubs/table-tennis-club'
+    | '/clubs/toastmasters-club-401'
+    | '/clubs/track-club'
+  id:
+    | '__root__'
+    | '/'
+    | '/clubs'
+    | '/documents'
+    | '/photos'
+    | '/clubs_/aero-fc-soccer-club'
+    | '/clubs_/aerospace-career-development-club'
+    | '/clubs_/aerospace-holiday-gift-drive'
+    | '/clubs_/aerospace-musicians-network'
+    | '/clubs_/aerospace-players'
+    | '/clubs_/aerospace-retirees-club'
+    | '/clubs_/aerospace-softball-club-east'
+    | '/clubs_/aerospace-swap-meet'
+    | '/clubs_/aerovision-toastmasters'
+    | '/clubs_/amateur-radio-club'
+    | '/clubs_/astronomy-club'
+    | '/clubs_/basketball'
+    | '/clubs_/book-club'
+    | '/clubs_/colorado-music-and-dance-club'
+    | '/clubs_/cos-board-game-club'
+    | '/clubs_/cos-outdoors-club'
+    | '/clubs_/cos-radio-club'
+    | '/clubs_/cycling-club'
+    | '/clubs_/dance-club'
+    | '/clubs_/disney-club'
+    | '/clubs_/diy-club'
+    | '/clubs_/east-coast-board-game-club'
+    | '/clubs_/gaming-club'
+    | '/clubs_/gardening-club'
+    | '/clubs_/genealogy-club'
+    | '/clubs_/gun-and-marksmanship'
+    | '/clubs_/hockey-club'
+    | '/clubs_/lego-club'
+    | '/clubs_/outdoors-club'
+    | '/clubs_/rafting-and-kayaking-club-river-dogs'
+    | '/clubs_/scuba-club'
+    | '/clubs_/ski-and-board-club'
+    | '/clubs_/softball-east'
+    | '/clubs_/table-tennis-club'
+    | '/clubs_/toastmasters-club-401'
+    | '/clubs_/track-club'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +522,42 @@ export interface RootRouteChildren {
   ClubsRoute: typeof ClubsRoute
   DocumentsRoute: typeof DocumentsRoute
   PhotosRoute: typeof PhotosRoute
+  ClubsAeroFcSoccerClubRoute: typeof ClubsAeroFcSoccerClubRoute
+  ClubsAerospaceCareerDevelopmentClubRoute: typeof ClubsAerospaceCareerDevelopmentClubRoute
+  ClubsAerospaceHolidayGiftDriveRoute: typeof ClubsAerospaceHolidayGiftDriveRoute
+  ClubsAerospaceMusiciansNetworkRoute: typeof ClubsAerospaceMusiciansNetworkRoute
+  ClubsAerospacePlayersRoute: typeof ClubsAerospacePlayersRoute
+  ClubsAerospaceRetireesClubRoute: typeof ClubsAerospaceRetireesClubRoute
+  ClubsAerospaceSoftballClubEastRoute: typeof ClubsAerospaceSoftballClubEastRoute
+  ClubsAerospaceSwapMeetRoute: typeof ClubsAerospaceSwapMeetRoute
+  ClubsAerovisionToastmastersRoute: typeof ClubsAerovisionToastmastersRoute
+  ClubsAmateurRadioClubRoute: typeof ClubsAmateurRadioClubRoute
+  ClubsAstronomyClubRoute: typeof ClubsAstronomyClubRoute
+  ClubsBasketballRoute: typeof ClubsBasketballRoute
+  ClubsBookClubRoute: typeof ClubsBookClubRoute
+  ClubsColoradoMusicAndDanceClubRoute: typeof ClubsColoradoMusicAndDanceClubRoute
+  ClubsCosBoardGameClubRoute: typeof ClubsCosBoardGameClubRoute
+  ClubsCosOutdoorsClubRoute: typeof ClubsCosOutdoorsClubRoute
+  ClubsCosRadioClubRoute: typeof ClubsCosRadioClubRoute
+  ClubsCyclingClubRoute: typeof ClubsCyclingClubRoute
+  ClubsDanceClubRoute: typeof ClubsDanceClubRoute
+  ClubsDisneyClubRoute: typeof ClubsDisneyClubRoute
+  ClubsDiyClubRoute: typeof ClubsDiyClubRoute
+  ClubsEastCoastBoardGameClubRoute: typeof ClubsEastCoastBoardGameClubRoute
+  ClubsGamingClubRoute: typeof ClubsGamingClubRoute
+  ClubsGardeningClubRoute: typeof ClubsGardeningClubRoute
+  ClubsGenealogyClubRoute: typeof ClubsGenealogyClubRoute
+  ClubsGunAndMarksmanshipRoute: typeof ClubsGunAndMarksmanshipRoute
+  ClubsHockeyClubRoute: typeof ClubsHockeyClubRoute
+  ClubsLegoClubRoute: typeof ClubsLegoClubRoute
+  ClubsOutdoorsClubRoute: typeof ClubsOutdoorsClubRoute
+  ClubsRaftingAndKayakingClubRiverDogsRoute: typeof ClubsRaftingAndKayakingClubRiverDogsRoute
+  ClubsScubaClubRoute: typeof ClubsScubaClubRoute
+  ClubsSkiAndBoardClubRoute: typeof ClubsSkiAndBoardClubRoute
+  ClubsSoftballEastRoute: typeof ClubsSoftballEastRoute
+  ClubsTableTennisClubRoute: typeof ClubsTableTennisClubRoute
+  ClubsToastmastersClub401Route: typeof ClubsToastmastersClub401Route
+  ClubsTrackClubRoute: typeof ClubsTrackClubRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +590,258 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PhotosRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/clubs_/aero-fc-soccer-club': {
+      id: '/clubs_/aero-fc-soccer-club'
+      path: '/clubs/aero-fc-soccer-club'
+      fullPath: '/clubs/aero-fc-soccer-club'
+      preLoaderRoute: typeof ClubsAeroFcSoccerClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-career-development-club': {
+      id: '/clubs_/aerospace-career-development-club'
+      path: '/clubs/aerospace-career-development-club'
+      fullPath: '/clubs/aerospace-career-development-club'
+      preLoaderRoute: typeof ClubsAerospaceCareerDevelopmentClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-holiday-gift-drive': {
+      id: '/clubs_/aerospace-holiday-gift-drive'
+      path: '/clubs/aerospace-holiday-gift-drive'
+      fullPath: '/clubs/aerospace-holiday-gift-drive'
+      preLoaderRoute: typeof ClubsAerospaceHolidayGiftDriveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-musicians-network': {
+      id: '/clubs_/aerospace-musicians-network'
+      path: '/clubs/aerospace-musicians-network'
+      fullPath: '/clubs/aerospace-musicians-network'
+      preLoaderRoute: typeof ClubsAerospaceMusiciansNetworkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-players': {
+      id: '/clubs_/aerospace-players'
+      path: '/clubs/aerospace-players'
+      fullPath: '/clubs/aerospace-players'
+      preLoaderRoute: typeof ClubsAerospacePlayersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-retirees-club': {
+      id: '/clubs_/aerospace-retirees-club'
+      path: '/clubs/aerospace-retirees-club'
+      fullPath: '/clubs/aerospace-retirees-club'
+      preLoaderRoute: typeof ClubsAerospaceRetireesClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-softball-club-east': {
+      id: '/clubs_/aerospace-softball-club-east'
+      path: '/clubs/aerospace-softball-club-east'
+      fullPath: '/clubs/aerospace-softball-club-east'
+      preLoaderRoute: typeof ClubsAerospaceSoftballClubEastRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerospace-swap-meet': {
+      id: '/clubs_/aerospace-swap-meet'
+      path: '/clubs/aerospace-swap-meet'
+      fullPath: '/clubs/aerospace-swap-meet'
+      preLoaderRoute: typeof ClubsAerospaceSwapMeetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/aerovision-toastmasters': {
+      id: '/clubs_/aerovision-toastmasters'
+      path: '/clubs/aerovision-toastmasters'
+      fullPath: '/clubs/aerovision-toastmasters'
+      preLoaderRoute: typeof ClubsAerovisionToastmastersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/amateur-radio-club': {
+      id: '/clubs_/amateur-radio-club'
+      path: '/clubs/amateur-radio-club'
+      fullPath: '/clubs/amateur-radio-club'
+      preLoaderRoute: typeof ClubsAmateurRadioClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/astronomy-club': {
+      id: '/clubs_/astronomy-club'
+      path: '/clubs/astronomy-club'
+      fullPath: '/clubs/astronomy-club'
+      preLoaderRoute: typeof ClubsAstronomyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/basketball': {
+      id: '/clubs_/basketball'
+      path: '/clubs/basketball'
+      fullPath: '/clubs/basketball'
+      preLoaderRoute: typeof ClubsBasketballRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/book-club': {
+      id: '/clubs_/book-club'
+      path: '/clubs/book-club'
+      fullPath: '/clubs/book-club'
+      preLoaderRoute: typeof ClubsBookClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/colorado-music-and-dance-club': {
+      id: '/clubs_/colorado-music-and-dance-club'
+      path: '/clubs/colorado-music-and-dance-club'
+      fullPath: '/clubs/colorado-music-and-dance-club'
+      preLoaderRoute: typeof ClubsColoradoMusicAndDanceClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/cos-board-game-club': {
+      id: '/clubs_/cos-board-game-club'
+      path: '/clubs/cos-board-game-club'
+      fullPath: '/clubs/cos-board-game-club'
+      preLoaderRoute: typeof ClubsCosBoardGameClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/cos-outdoors-club': {
+      id: '/clubs_/cos-outdoors-club'
+      path: '/clubs/cos-outdoors-club'
+      fullPath: '/clubs/cos-outdoors-club'
+      preLoaderRoute: typeof ClubsCosOutdoorsClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/cos-radio-club': {
+      id: '/clubs_/cos-radio-club'
+      path: '/clubs/cos-radio-club'
+      fullPath: '/clubs/cos-radio-club'
+      preLoaderRoute: typeof ClubsCosRadioClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/cycling-club': {
+      id: '/clubs_/cycling-club'
+      path: '/clubs/cycling-club'
+      fullPath: '/clubs/cycling-club'
+      preLoaderRoute: typeof ClubsCyclingClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/dance-club': {
+      id: '/clubs_/dance-club'
+      path: '/clubs/dance-club'
+      fullPath: '/clubs/dance-club'
+      preLoaderRoute: typeof ClubsDanceClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/disney-club': {
+      id: '/clubs_/disney-club'
+      path: '/clubs/disney-club'
+      fullPath: '/clubs/disney-club'
+      preLoaderRoute: typeof ClubsDisneyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/diy-club': {
+      id: '/clubs_/diy-club'
+      path: '/clubs/diy-club'
+      fullPath: '/clubs/diy-club'
+      preLoaderRoute: typeof ClubsDiyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/east-coast-board-game-club': {
+      id: '/clubs_/east-coast-board-game-club'
+      path: '/clubs/east-coast-board-game-club'
+      fullPath: '/clubs/east-coast-board-game-club'
+      preLoaderRoute: typeof ClubsEastCoastBoardGameClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/gaming-club': {
+      id: '/clubs_/gaming-club'
+      path: '/clubs/gaming-club'
+      fullPath: '/clubs/gaming-club'
+      preLoaderRoute: typeof ClubsGamingClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/gardening-club': {
+      id: '/clubs_/gardening-club'
+      path: '/clubs/gardening-club'
+      fullPath: '/clubs/gardening-club'
+      preLoaderRoute: typeof ClubsGardeningClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/genealogy-club': {
+      id: '/clubs_/genealogy-club'
+      path: '/clubs/genealogy-club'
+      fullPath: '/clubs/genealogy-club'
+      preLoaderRoute: typeof ClubsGenealogyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/gun-and-marksmanship': {
+      id: '/clubs_/gun-and-marksmanship'
+      path: '/clubs/gun-and-marksmanship'
+      fullPath: '/clubs/gun-and-marksmanship'
+      preLoaderRoute: typeof ClubsGunAndMarksmanshipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/hockey-club': {
+      id: '/clubs_/hockey-club'
+      path: '/clubs/hockey-club'
+      fullPath: '/clubs/hockey-club'
+      preLoaderRoute: typeof ClubsHockeyClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/lego-club': {
+      id: '/clubs_/lego-club'
+      path: '/clubs/lego-club'
+      fullPath: '/clubs/lego-club'
+      preLoaderRoute: typeof ClubsLegoClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/outdoors-club': {
+      id: '/clubs_/outdoors-club'
+      path: '/clubs/outdoors-club'
+      fullPath: '/clubs/outdoors-club'
+      preLoaderRoute: typeof ClubsOutdoorsClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/rafting-and-kayaking-club-river-dogs': {
+      id: '/clubs_/rafting-and-kayaking-club-river-dogs'
+      path: '/clubs/rafting-and-kayaking-club-river-dogs'
+      fullPath: '/clubs/rafting-and-kayaking-club-river-dogs'
+      preLoaderRoute: typeof ClubsRaftingAndKayakingClubRiverDogsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/scuba-club': {
+      id: '/clubs_/scuba-club'
+      path: '/clubs/scuba-club'
+      fullPath: '/clubs/scuba-club'
+      preLoaderRoute: typeof ClubsScubaClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/ski-and-board-club': {
+      id: '/clubs_/ski-and-board-club'
+      path: '/clubs/ski-and-board-club'
+      fullPath: '/clubs/ski-and-board-club'
+      preLoaderRoute: typeof ClubsSkiAndBoardClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/softball-east': {
+      id: '/clubs_/softball-east'
+      path: '/clubs/softball-east'
+      fullPath: '/clubs/softball-east'
+      preLoaderRoute: typeof ClubsSoftballEastRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/table-tennis-club': {
+      id: '/clubs_/table-tennis-club'
+      path: '/clubs/table-tennis-club'
+      fullPath: '/clubs/table-tennis-club'
+      preLoaderRoute: typeof ClubsTableTennisClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/toastmasters-club-401': {
+      id: '/clubs_/toastmasters-club-401'
+      path: '/clubs/toastmasters-club-401'
+      fullPath: '/clubs/toastmasters-club-401'
+      preLoaderRoute: typeof ClubsToastmastersClub401RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/clubs_/track-club': {
+      id: '/clubs_/track-club'
+      path: '/clubs/track-club'
+      fullPath: '/clubs/track-club'
+      preLoaderRoute: typeof ClubsTrackClubRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +850,44 @@ const rootRouteChildren: RootRouteChildren = {
   ClubsRoute: ClubsRoute,
   DocumentsRoute: DocumentsRoute,
   PhotosRoute: PhotosRoute,
+  ClubsAeroFcSoccerClubRoute: ClubsAeroFcSoccerClubRoute,
+  ClubsAerospaceCareerDevelopmentClubRoute:
+    ClubsAerospaceCareerDevelopmentClubRoute,
+  ClubsAerospaceHolidayGiftDriveRoute: ClubsAerospaceHolidayGiftDriveRoute,
+  ClubsAerospaceMusiciansNetworkRoute: ClubsAerospaceMusiciansNetworkRoute,
+  ClubsAerospacePlayersRoute: ClubsAerospacePlayersRoute,
+  ClubsAerospaceRetireesClubRoute: ClubsAerospaceRetireesClubRoute,
+  ClubsAerospaceSoftballClubEastRoute: ClubsAerospaceSoftballClubEastRoute,
+  ClubsAerospaceSwapMeetRoute: ClubsAerospaceSwapMeetRoute,
+  ClubsAerovisionToastmastersRoute: ClubsAerovisionToastmastersRoute,
+  ClubsAmateurRadioClubRoute: ClubsAmateurRadioClubRoute,
+  ClubsAstronomyClubRoute: ClubsAstronomyClubRoute,
+  ClubsBasketballRoute: ClubsBasketballRoute,
+  ClubsBookClubRoute: ClubsBookClubRoute,
+  ClubsColoradoMusicAndDanceClubRoute: ClubsColoradoMusicAndDanceClubRoute,
+  ClubsCosBoardGameClubRoute: ClubsCosBoardGameClubRoute,
+  ClubsCosOutdoorsClubRoute: ClubsCosOutdoorsClubRoute,
+  ClubsCosRadioClubRoute: ClubsCosRadioClubRoute,
+  ClubsCyclingClubRoute: ClubsCyclingClubRoute,
+  ClubsDanceClubRoute: ClubsDanceClubRoute,
+  ClubsDisneyClubRoute: ClubsDisneyClubRoute,
+  ClubsDiyClubRoute: ClubsDiyClubRoute,
+  ClubsEastCoastBoardGameClubRoute: ClubsEastCoastBoardGameClubRoute,
+  ClubsGamingClubRoute: ClubsGamingClubRoute,
+  ClubsGardeningClubRoute: ClubsGardeningClubRoute,
+  ClubsGenealogyClubRoute: ClubsGenealogyClubRoute,
+  ClubsGunAndMarksmanshipRoute: ClubsGunAndMarksmanshipRoute,
+  ClubsHockeyClubRoute: ClubsHockeyClubRoute,
+  ClubsLegoClubRoute: ClubsLegoClubRoute,
+  ClubsOutdoorsClubRoute: ClubsOutdoorsClubRoute,
+  ClubsRaftingAndKayakingClubRiverDogsRoute:
+    ClubsRaftingAndKayakingClubRiverDogsRoute,
+  ClubsScubaClubRoute: ClubsScubaClubRoute,
+  ClubsSkiAndBoardClubRoute: ClubsSkiAndBoardClubRoute,
+  ClubsSoftballEastRoute: ClubsSoftballEastRoute,
+  ClubsTableTennisClubRoute: ClubsTableTennisClubRoute,
+  ClubsToastmastersClub401Route: ClubsToastmastersClub401Route,
+  ClubsTrackClubRoute: ClubsTrackClubRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

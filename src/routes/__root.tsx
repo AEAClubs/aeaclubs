@@ -96,7 +96,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
+<<<<<<< HEAD
         href: "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+=======
+        href: "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap",
+>>>>>>> 967f5498f33f25a7511b0136a5e5697191a3d16a
       },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
@@ -128,7 +132,11 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col bg-background font-sans text-foreground">
         <SiteHeader />
+<<<<<<< HEAD
         <div className="flex-1">
+=======
+        <div className="flex flex-1 flex-col">
+>>>>>>> 967f5498f33f25a7511b0136a5e5697191a3d16a
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <Outlet />
         </div>
